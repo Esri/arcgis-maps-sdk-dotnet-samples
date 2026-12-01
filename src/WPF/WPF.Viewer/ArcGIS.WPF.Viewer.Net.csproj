@@ -80,6 +80,7 @@
   </ItemGroup>
   <!-- Imports -->
   <Import Project="..\..\Samples.Shared\ArcGIS.Samples.Shared.projitems" Label="Shared" />
+  <Import Project="..\WPF.StorePackage\StorePackage.targets" Condition="'$(BuildStorePackage)' == 'true'" />
   <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
     <ItemGroup>
       <XamlFiles Include="$(ProjectDir)**\*.xaml" Exclude="$(ProjectDir)\bin\**\*.xaml;$(ProjectDir)\obj\**\*.xaml" />

@@ -2,7 +2,7 @@ REM @ECHO OFF
 
 REM Default environment variables
 IF "%DOTNET_VERSION%" == "" (
-  set DOTNET_VERSION=10.0.403
+  set DOTNET_VERSION=10.0.404
 )
 IF "%RELEASE_VERSION%" == "" (
   SET RELEASE_VERSION=300.2.0
@@ -71,7 +71,5 @@ IF "%ARCGIS_API_KEY%" NEQ "" (
 
 IF DEFINED PUBLISHER set PUBLISHER=%PUBLISHER:\"="%
 %DOTNET_EXE% msbuild %~dp0GenerateApps.msbuild -t:BuildAll -p:BUILD_NUM=%BUILD_NUM% -p:RELEASE_VERSION=%RELEASE_VERSION% -p:PFXSignaturePassword=%PFXSignaturePassword% -p:PFXSignatureFile=%PFXSignatureFile% -p:PackageCertificateThumbprint=%PackageCertificateThumbprint% -p:KeyStoreFile=%KeyStoreFile% -p:KeyPass=%KeyPass% -p:KeyAlias=%KeyAlias%
-SET BUILD_EXIT_CODE=%ERRORLEVEL%
 
 %DOTNET_EXE% build-server shutdown
-EXIT /B %BUILD_EXIT_CODE%

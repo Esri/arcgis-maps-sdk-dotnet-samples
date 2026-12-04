@@ -29,7 +29,7 @@ Pan and zoom around the map. Observe graphics that show utility associations bet
 
 * [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
 * [UtilityAssociation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssociation.html)
-* UtilityAssociationType
+* [UtilityAssociationType](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssociationType.html)
 * [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 
 ## About the data

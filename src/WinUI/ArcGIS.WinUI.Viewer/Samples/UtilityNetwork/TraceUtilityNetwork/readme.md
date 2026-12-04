@@ -32,21 +32,21 @@ Tap on one or more features while 'Add starting locations' or 'Add barriers' is 
 
 ## Relevant API
 
-* FractionAlong
+* [GeometryEngine.FractionAlong](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.FractionAlong.html)
 * [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
 * [UtilityAssetType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssetType.html)
-* UtilityDomainNetwork
+* [UtilityDomainNetwork](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityDomainNetwork.html)
 * [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
-* UtilityElementTraceResult
+* [UtilityElementTraceResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElementTraceResult.html)
 * [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
+* [UtilityNetworkDefinition](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkDefinition.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkSource.html)
+* [UtilityTerminal](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTerminal.html)
+* [UtilityTier](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTier.html)
 * [UtilityTraceConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceConfiguration.html)
 * [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
-* UtilityTraceResult
-* UtilityTraceType
+* [UtilityTraceResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceResult.html)
+* [UtilityTraceType](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceType.html)
 * [UtilityTraversability](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraversability.html)
 
 ## About the data

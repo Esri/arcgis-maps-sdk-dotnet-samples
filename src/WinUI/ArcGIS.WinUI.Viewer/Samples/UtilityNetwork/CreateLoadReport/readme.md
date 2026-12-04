@@ -31,21 +31,21 @@ Choose phases to be included in the report. Click 'Run Report' to initiate a dow
 
 * [UtilityAssetType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssetType.html)
 * [UtilityCategoryComparison](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityCategoryComparison.html)
-* UtilityDomainNetwork
+* [UtilityDomainNetwork](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityDomainNetwork.html)
 * [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
-* UtilityElementTraceResult
+* [UtilityElementTraceResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElementTraceResult.html)
 * [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
-* UtilityNetworkAttribute
+* [UtilityNetworkAttribute](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkAttribute.html)
 * [UtilityNetworkAttributeComparison](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkAttributeComparison.html)
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
+* [UtilityNetworkDefinition](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkDefinition.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkSource.html)
+* [UtilityTerminal](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTerminal.html)
+* [UtilityTier](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTier.html)
 * [UtilityTraceConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceConfiguration.html)
 * [UtilityTraceFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceFunction.html)
 * [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
-* UtilityTraceResult
-* UtilityTraceType
+* [UtilityTraceResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceResult.html)
+* [UtilityTraceType](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceType.html)
 * [UtilityTraversability](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraversability.html)
 
 ## About the data

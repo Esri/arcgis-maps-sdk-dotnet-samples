@@ -29,10 +29,10 @@ A Local Server and Local Feature Service will automatically be started. Once sta
 ## Relevant API
 
 * [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
-* LocalFeatureService
-* LocalServer
-* LocalServerStatus
-* StatusChangedEvent
+* [LocalFeatureService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalFeatureService.html)
+* [LocalServer](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServer.html)
+* [LocalServerStatus](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServerStatus.html)
+* [StatusChangedEventArgs](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.StatusChangedEventArgs.html)
 
 ## Offline data
 

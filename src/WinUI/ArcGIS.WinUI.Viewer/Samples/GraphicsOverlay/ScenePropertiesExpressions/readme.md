@@ -23,7 +23,7 @@ Adjust the heading and pitch sliders to rotate the cone.
 
 ## Relevant API
 
-* Graphic.Attributes
+* [GeoElement.Attributes](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.Attributes.html)
 * [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
 * [RendererSceneProperties](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.RendererSceneProperties.html)
 * [RendererSceneProperties.HeadingExpression](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.RendererSceneProperties.HeadingExpression.html)

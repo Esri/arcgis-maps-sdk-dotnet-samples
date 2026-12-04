@@ -25,14 +25,14 @@ When the sample opens, the map shows the results of a preconfigured terrain suit
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
+* [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.BooleanFieldFunction.html)
+* [Colormap](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Colormap.html)
+* [ColormapRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ColormapRenderer.html)
+* [ContinuousField](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousField.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousFieldFunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousFieldSupplier.html)
+* [FieldAnalysis](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.FieldAnalysis.html)
 
 ## Offline data
 

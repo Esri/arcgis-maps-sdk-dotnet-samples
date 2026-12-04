@@ -25,9 +25,9 @@ Switch to manual mode to choose Light, Dark, High contrast light, or High contra
 
 ## Relevant API
 
-* Basemap
-* BasemapStyle
-* Map
+* [Basemap](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Basemap.html)
+* [BasemapStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyle.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 
 ## About the data
 

@@ -34,18 +34,18 @@ Use the filter controls to show points that match selected classification codes,
 
 ## Relevant API
 
-* PointCloudBitfieldFilter
-* PointCloudClassBreaksRenderer
+* [PointCloudBitfieldFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudBitfieldFilter.html)
+* [PointCloudClassBreaksRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudClassBreaksRenderer.html)
 * PointCloudColorClassBreak
 * PointCloudColorStop
 * PointCloudColorUniqueValue
-* PointCloudLayer
-* PointCloudReturnFilter
-* PointCloudRGBRenderer
+* [PointCloudLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloudLayer.html)
+* [PointCloudReturnFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudReturnFilter.html)
+* [PointCloudRGBRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudRGBRenderer.html)
 * PointCloudSplatAlgorithm
-* PointCloudStretchRenderer
-* PointCloudUniqueValueRenderer
-* PointCloudValueFilter
+* [PointCloudStretchRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudStretchRenderer.html)
+* [PointCloudUniqueValueRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudUniqueValueRenderer.html)
+* [PointCloudValueFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloud.PointCloudValueFilter.html)
 
 ## About the data
 

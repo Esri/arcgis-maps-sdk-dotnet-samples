@@ -23,11 +23,11 @@ This sample is graphics intensive and includes audio. Performance may be poor on
 
 ## Relevant API
 
-* KmlTour
+* [KmlTour](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTour.html)
 * KmlTour.PropertyChanged
 * KmlTour.TourStatus
-* KmlTourController
-* KmlTourController.Pause()
+* [KmlTourController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.html)
+* [KmlTourController.Pause()](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Job-1.Pause.html)
 * KmlTourController.Play()
 * KmlTourController.Reset()
 * KmlTourController.Tour

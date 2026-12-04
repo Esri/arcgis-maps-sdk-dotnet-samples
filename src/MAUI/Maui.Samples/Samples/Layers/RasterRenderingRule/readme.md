@@ -23,8 +23,8 @@ Run the sample and use the drop-down menu at the top to select a rendering rule.
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 * RenderingRule
 
 ## About the data

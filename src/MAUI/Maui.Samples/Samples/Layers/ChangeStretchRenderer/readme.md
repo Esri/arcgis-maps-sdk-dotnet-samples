@@ -28,14 +28,14 @@ Then configure the parameters and tap 'Update renderer'.
 
 ## Relevant API
 
-* ColorRamp
+* [ColorRamp](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ColorRamp.html)
 * MinMaxStretchParameters
 * PercentClipStretchParameters
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 * StandardDeviationStretchParameters
 * StretchParameters
-* StretchRenderer
+* [StretchRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.StretchRenderer.html)
 
 ## Offline data
 

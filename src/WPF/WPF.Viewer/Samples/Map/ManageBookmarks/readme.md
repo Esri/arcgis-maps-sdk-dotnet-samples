@@ -21,9 +21,9 @@ The map in the sample comes pre-populated with a set of bookmarks. To access a b
 
 ## Relevant API
 
-* Bookmark
+* [Bookmark](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Bookmark.html)
 * BookmarkList
-* Viewpoint
+* [Viewpoint](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Viewpoint.html)
 
 ## Tags
 

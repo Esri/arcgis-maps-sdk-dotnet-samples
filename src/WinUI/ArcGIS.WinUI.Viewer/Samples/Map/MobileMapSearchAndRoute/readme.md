@@ -24,13 +24,13 @@ A list of maps from a mobile map package will be displayed. If the map contains 
 ## Relevant API
 
 * GeocodeResult
-* MobileMapPackage
+* [MobileMapPackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileMapPackage.html)
 * ReverseGeocodeParameters
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* TransportationNetworkDataset
+* [Route](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.html)
+* [RouteParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.html)
+* [RouteResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteResult.html)
+* [RouteTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteTask.html)
+* [TransportationNetworkDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.TransportationNetworkDataset.html)
 
 ## Offline data
 

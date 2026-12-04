@@ -31,12 +31,12 @@ In order to find any service areas at least one facility needs to be added to th
 
 ## Relevant API
 
-* PolylineBarrier
-* ServiceAreaFacility
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [PolylineBarrier](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.PolylineBarrier.html)
+* [ServiceAreaFacility](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaFacility.html)
+* [ServiceAreaParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaParameters.html)
+* [ServiceAreaPolygon](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaPolygon.html)
+* [ServiceAreaResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaResult.html)
+* [ServiceAreaTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaTask.html)
 
 ## Tags
 

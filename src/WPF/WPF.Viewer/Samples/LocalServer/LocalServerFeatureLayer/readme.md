@@ -28,7 +28,7 @@ A Local Server and Local Feature Service will automatically be started. Once sta
 
 ## Relevant API
 
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
 * LocalFeatureService
 * LocalServer
 * LocalServerStatus

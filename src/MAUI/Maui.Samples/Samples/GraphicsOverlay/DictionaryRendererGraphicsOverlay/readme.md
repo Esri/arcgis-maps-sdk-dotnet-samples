@@ -27,9 +27,9 @@ Pan and zoom to explore military symbols on the map.
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* GraphicsOverlay
+* [DictionaryRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionaryRenderer.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionarySymbolStyle.html)
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
 
 ## Offline data
 

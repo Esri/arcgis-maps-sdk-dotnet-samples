@@ -30,16 +30,16 @@ When opened, the sample displays an electronic navigational chart. Tap on the ma
 
 ## Relevant API
 
-* EncCell
-* EncDataset
+* [EncCell](https://developers.arcgis.com/net/api-reference/api/netwin/Hydrography/Esri.ArcGISRuntime.Hydrography.EncCell.html)
+* [EncDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Hydrography/Esri.ArcGISRuntime.Hydrography.EncDataset.html)
 * EncDisplaySettings
-* EncEnvironmentSettings
-* EncExchangeSet
-* EncLayer
+* [EncEnvironmentSettings](https://developers.arcgis.com/net/api-reference/api/netwin/Hydrography/Esri.ArcGISRuntime.Hydrography.EncEnvironmentSettings.html)
+* [EncExchangeSet](https://developers.arcgis.com/net/api-reference/api/netwin/Hydrography/Esri.ArcGISRuntime.Hydrography.EncExchangeSet.html)
+* [EncLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Hydrography/Esri.ArcGISRuntime.Mapping.EncLayer.html)
 * EncMarinerSettings
 * EncTextGroupVisibilitySettings
 * EncViewingGroupSettings
-* IdentifyLayerResult
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
 
 ## Offline data
 

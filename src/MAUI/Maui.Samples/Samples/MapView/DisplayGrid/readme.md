@@ -24,13 +24,13 @@ Use the controls to change the grid settings. You can change the view from 2D or
 
 ## Relevant API
 
-* Grid
-* LatitudeLongitudeGrid
-* MapView
+* [Grid](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.Grid.html)
+* [LatitudeLongitudeGrid](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LatitudeLongitudeGrid.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 * MGRSGrid
-* SceneView
-* SimpleLineSymbol
-* TextSymbol
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleLineSymbol.html)
+* [TextSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.TextSymbol.html)
 * USNGGrid
 * UTMGrid
 

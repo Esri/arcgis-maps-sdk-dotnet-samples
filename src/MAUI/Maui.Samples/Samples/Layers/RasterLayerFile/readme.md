@@ -20,8 +20,8 @@ When the sample starts, a raster will be loaded from a file and displayed in the
 
 ## Relevant API
 
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## Offline data
 

@@ -20,7 +20,7 @@ Each sublayer has a check box which can be used to toggle the visibility of the 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
 
 ## Tags
 

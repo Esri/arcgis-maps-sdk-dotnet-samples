@@ -34,28 +34,28 @@ Example barrier conditions for the default dataset:
 
 ## Relevant API
 
-* CodedValueDomain
-* UtilityAssetType
+* [CodedValueDomain](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.CodedValueDomain.html)
+* [UtilityAssetType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssetType.html)
 * UtilityAttributeComparisonOperator
-* UtilityCategory
-* UtilityCategoryComparison
+* [UtilityCategory](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityCategory.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityCategoryComparison.html)
 * UtilityCategoryComparisonOperator
 * UtilityDomainNetwork
-* UtilityElement
+* [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
 * UtilityElementTraceResult
-* UtilityNetwork
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 * UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkAttributeComparison.html)
 * UtilityNetworkDefinition
 * UtilityTerminal
 * UtilityTier
 * UtilityTraceAndCondition
-* UtilityTraceConfiguration
+* [UtilityTraceConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceConfiguration.html)
 * UtilityTraceOrCondition
-* UtilityTraceParameters
+* [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
 * UtilityTraceResult
 * UtilityTraceType
-* UtilityTraversability
+* [UtilityTraversability](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraversability.html)
 
 ## About the data
 

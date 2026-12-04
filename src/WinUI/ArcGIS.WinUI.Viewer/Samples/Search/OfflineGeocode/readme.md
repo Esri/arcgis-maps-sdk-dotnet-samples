@@ -19,9 +19,9 @@ Type the address in the Search menu option or select from the list to `Geocode` 
 
 ## Relevant API
 
-* GeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.GeocodeParameters.html)
 * GeocodeResult
-* LocatorTask
+* [LocatorTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.LocatorTask.html)
 * ReverseGeocodeParameters
 
 ## Offline data

@@ -25,7 +25,7 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 
 ## Relevant API
 
-* ImageServiceRaster
+* [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
 * MosaicMethod
 * MosaicOperation
 * MosaicRule

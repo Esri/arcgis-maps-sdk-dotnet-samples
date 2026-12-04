@@ -22,15 +22,15 @@ The contents of the KML file are shown in a tree. Select a node to zoom to that 
 ## Relevant API
 
 * KmlContainer
-* KmlDataset
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
 * KmlDocument
 * KmlFolder
 * KmlGroundOverlay
-* KmlLayer
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
 * KmlNetworkLink
-* KmlNode
+* [KmlNode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.html)
 * KmlPlacemark
-* KmlScreenOverlay
+* [KmlScreenOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlScreenOverlay.html)
 
 ## About the data
 

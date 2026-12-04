@@ -20,7 +20,7 @@ Run the sample and view the map image layer. As you navigate the map, the layer 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
 
 ## Tags
 

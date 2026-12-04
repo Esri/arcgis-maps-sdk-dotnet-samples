@@ -22,10 +22,10 @@ Wait for the map image layer to load. Tap the button to apply a unique value ren
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageSubLayer
-* ClassBreaksRenderer
-* ClassBreaksRenderer.ClassBreak
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
+* [ArcGISMapImageSubLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageSublayer.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreaksRenderer.html)
+* [ClassBreaksRenderer.ClassBreak](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreak.html)
 
 ## About the data
 

@@ -20,10 +20,10 @@ Pan and zoom to find an interesting location, then use the button to take a scre
 
 ## Relevant API
 
-* GeoView.DrawStatus
-* GeoView.DrawStatusChanged
-* GeoView.ExportImageAsync
-* RuntimeImage
+* [GeoView.DrawStatus](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.DrawStatus.html)
+* [GeoView.DrawStatusChanged](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.DrawStatusChanged.html)
+* [GeoView.ExportImageAsync](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.ExportImageAsync.html)
+* [RuntimeImage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.RuntimeImage.html)
 * RuntimeImage.ToImageSourceAsync
 
 ## Tags

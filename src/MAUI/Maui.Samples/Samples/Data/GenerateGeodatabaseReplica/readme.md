@@ -24,8 +24,8 @@ Zoom to any extent. Then tap the generate button to generate a geodatabase of fe
 
 * GenerateGeodatabaseReplicaJob
 * GenerateGeodatabaseReplicaParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [Geodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GeodatabaseSyncTask.html)
 
 ## Tags
 

@@ -24,11 +24,11 @@ The raster function is applied automatically when the sample starts and the resu
 
 ## Relevant API
 
-* ImageServiceRaster
-* Raster
+* [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
 * RasterFunction
 * RasterFunctionArguments
-* RasterLayer
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## About the data
 

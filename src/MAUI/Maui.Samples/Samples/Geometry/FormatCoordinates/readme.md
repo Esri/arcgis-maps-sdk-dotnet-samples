@@ -20,7 +20,7 @@ Tap on the map to see a callout with the tapped location's coordinate formatted 
 
 ## Relevant API
 
-* CoordinateFormatter
+* [CoordinateFormatter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.CoordinateFormatter.html)
 * CoordinateFormatter.LatitudeLongitudeFormat
 * CoordinateFormatter.UtmConversionMode
 

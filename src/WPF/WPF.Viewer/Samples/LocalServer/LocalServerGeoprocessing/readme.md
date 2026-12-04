@@ -38,11 +38,11 @@ Contour Line Controls (Top Left):
 
 ## Relevant API
 
-* GeoprocessingDouble
-* GeoprocessingJob
-* GeoprocessingParameter
-* GeoprocessingParameters
-* GeoprocessingTask
+* [GeoprocessingDouble](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingDouble.html)
+* [GeoprocessingJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingJob.html)
+* [GeoprocessingParameter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameter.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameters.html)
+* [GeoprocessingTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingTask.html)
 * LocalGeoprocessingService
 * LocalGeoprocessingService.ServiceType
 * LocalServer

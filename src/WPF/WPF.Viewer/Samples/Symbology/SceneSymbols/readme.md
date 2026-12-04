@@ -23,8 +23,8 @@ When the scene loads, note the different types of 3D symbols that you can create
 ## Relevant API
 
 * SceneSymbol.AnchorPosition
-* SimpleMarkerSceneSymbol
-* SimpleMarkerSceneSymbol.Style
+* [SimpleMarkerSceneSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleMarkerSceneSymbol.html)
+* [SimpleMarkerSceneSymbol.Style](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Editing.GeometryEditorTool.Style.html)
 
 ## About the data
 

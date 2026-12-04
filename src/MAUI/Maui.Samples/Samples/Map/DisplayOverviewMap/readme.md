@@ -22,7 +22,7 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
-* MapView
+* [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 * OverviewMap
 
 ## About the data

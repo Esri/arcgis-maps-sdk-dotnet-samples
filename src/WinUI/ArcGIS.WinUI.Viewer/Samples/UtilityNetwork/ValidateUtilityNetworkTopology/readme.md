@@ -33,14 +33,14 @@ Select features to make edits and then use 'Update and Apply Edit' to send edits
 
 ## Relevant API
 
-* UtilityElement
+* [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
 * UtilityElementTraceResult
-* UtilityNetwork
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 * UtilityNetworkCapabilities
 * UtilityNetworkState
-* UtilityNetworkValidationJob
-* UtilityTraceConfiguration
-* UtilityTraceParameters
+* [UtilityNetworkValidationJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.UtilityNetworks.UtilityNetworkValidationJob.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceConfiguration.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
 * UtilityTraceResult
 
 ## About the data

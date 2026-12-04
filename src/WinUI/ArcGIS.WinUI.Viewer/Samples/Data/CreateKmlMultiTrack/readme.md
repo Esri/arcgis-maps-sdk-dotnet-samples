@@ -25,13 +25,13 @@ Tap **Start Navigation** to begin moving along a simulated trail. Tap **Record T
 
 ## Relevant API
 
-* KmlDataset
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
 * KmlDocument
-* KmlMultiTrack
+* [KmlMultiTrack](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlMultiTrack.html)
 * KmlPlacemark
-* KmlTrack
-* LocationDisplay
-* SimulatedLocationDataSource
+* [KmlTrack](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTrack.html)
+* [LocationDisplay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.SimulatedLocationDataSource.html)
 
 ## Tags
 

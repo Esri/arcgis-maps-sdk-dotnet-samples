@@ -20,9 +20,9 @@ The sample will load the KML file automatically. The data shown should refresh a
 
 ## Relevant API
 
-* KmlDataset
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
 * KmlDataset.NetworkLinkControlMessage
-* KmlLayer
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
 * KmlNetworkLinkControlMessageEventArgs
 
 ## Offline data

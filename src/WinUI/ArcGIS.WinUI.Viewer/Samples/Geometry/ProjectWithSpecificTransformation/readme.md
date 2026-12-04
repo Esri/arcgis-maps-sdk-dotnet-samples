@@ -21,8 +21,8 @@ View the values for: unprojected point, projected with the GeometryEngine defaul
 
 ## Relevant API
 
-* GeographicTransformation
-* GeographicTransformationStep
+* [GeographicTransformation](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeographicTransformation.html)
+* [GeographicTransformationStep](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeographicTransformationStep.html)
 
 ## About the data
 

@@ -27,10 +27,10 @@ Pan and zoom around the map. Observe graphics that show utility associations bet
 
 ## Relevant API
 
-* GraphicsOverlay
-* UtilityAssociation
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
+* [UtilityAssociation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssociation.html)
 * UtilityAssociationType
-* UtilityNetwork
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 
 ## About the data
 

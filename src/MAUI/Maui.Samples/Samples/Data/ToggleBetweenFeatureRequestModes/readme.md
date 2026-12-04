@@ -21,13 +21,13 @@ Run the sample and use the radio buttons to change what feature request modes yo
 
 ## Relevant API
 
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
 * FeatureRequestMode.ManualCache
 * FeatureRequestMode.NoCache
 * FeatureRequestMode.OnInteractionCache
-* ServiceFeatureTable
-* ServiceFeatureTable.FeatureRequestMode
-* ServiceFeatureTable.PopulateFromServiceAsync
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [ServiceFeatureTable.FeatureRequestMode](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.FeatureRequestMode.html)
+* [ServiceFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.PopulateFromServiceAsync.html)
 
 ## About the data
 

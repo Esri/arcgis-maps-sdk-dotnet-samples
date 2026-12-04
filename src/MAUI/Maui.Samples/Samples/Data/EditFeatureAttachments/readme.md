@@ -24,13 +24,13 @@ Tap a feature to load its attachments. Use the buttons to save, delete, or add a
 
 ## Relevant API
 
-* ApplyEditsAsync
-* DeleteAttachmentAsync
-* FeatureLayer
+* [ApplyEditsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.ApplyEditsAsync.html#Esri_ArcGISRuntime_Data_ServiceFeatureTable_ApplyEditsAsync)
+* [DeleteAttachmentAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ArcGISFeature.DeleteAttachmentAsync.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
 * FetchAttachmentsAsync
 * FetchDataAsync
-* ServiceFeatureTable
-* UpdateFeatureAsync
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [UpdateFeatureAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.UpdateFeatureAsync.html)
 
 ## Additional information
 

@@ -32,14 +32,14 @@ Red areas indicate terrain that would have no ground clearance given the set alt
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
+* [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.BooleanFieldFunction.html)
 * BooleanFieldSampleFunction
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSampleFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
+* [ContinuousField](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousField.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousFieldFunction.html)
+* [ContinuousFieldSampleFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousFieldSampleFunction.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousFieldSupplier.html)
+* [FieldAnalysis](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.FieldAnalysis.html)
 * FloatSupplier
 
 ## About the data

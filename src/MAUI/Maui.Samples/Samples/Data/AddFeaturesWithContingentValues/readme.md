@@ -31,14 +31,14 @@ Tap on the map to add a feature symbolizing a bird's nest. Then choose values de
 
 ## Relevant API
 
-* CodedValue
-* CodedValueDomain
-* ContingencyConstraintViolation
-* ContingentCodedValue
-* ContingentRangeValue
-* ContingentValuesDefinition
-* ContingentValuesResult
-* FeatureTable
+* [CodedValue](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.CodedValue.html)
+* [CodedValueDomain](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.CodedValueDomain.html)
+* [ContingencyConstraintViolation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ContingencyConstraintViolation.html)
+* [ContingentCodedValue](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ContingentCodedValue.html)
+* [ContingentRangeValue](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ContingentRangeValue.html)
+* [ContingentValuesDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ContingentValuesDefinition.html)
+* [ContingentValuesResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ContingentValuesResult.html)
+* [FeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.html)
 
 ## Offline data
 

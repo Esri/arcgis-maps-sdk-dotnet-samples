@@ -32,7 +32,7 @@ Pan and zoom around the map. Observe the displayed military symbology on the map
 
 ## Relevant API
 
-* DictionaryRenderer
+* [DictionaryRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionaryRenderer.html)
 * SymbolDictionary
 
 ## Offline data

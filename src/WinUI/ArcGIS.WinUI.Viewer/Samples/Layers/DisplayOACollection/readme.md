@@ -27,8 +27,8 @@ Pan the map and observe how new features are loaded from the OGC API feature ser
 
 ## Relevant API
 
-* OgcFeatureCollectionTable
-* QueryParameters
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.OgcFeatureCollectionTable.html)
+* [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
 
 ## About the data
 

@@ -23,13 +23,13 @@ Hover over a shared template to view its description. Select a template and tap 
 
 ## Relevant API
 
-* GeometryConstructionTool
-* GeometryEditor
-* ISharedTemplateSource
-* ServiceGeodatabase
-* SharedTemplate
-* SharedTemplateFeatureCreationSet
-* SharedTemplateQueryParameters
+* [GeometryConstructionTool](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeometryConstructionTool.html)
+* [GeometryEditor](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Editing.GeometryEditor.html)
+* [ISharedTemplateSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ISharedTemplateSource.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
+* [SharedTemplate](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.SharedTemplate.html)
+* [SharedTemplateFeatureCreationSet](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.SharedTemplateFeatureCreationSet.html)
+* [SharedTemplateQueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.SharedTemplateQueryParameters.html)
 
 ## About the data
 

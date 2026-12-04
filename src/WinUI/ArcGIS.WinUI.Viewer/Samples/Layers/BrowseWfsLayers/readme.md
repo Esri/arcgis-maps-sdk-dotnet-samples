@@ -25,9 +25,9 @@ Some WFS services return coordinates in X,Y order, while others return coordinat
 
 ## Relevant API
 
-* FeatureLayer
-* WfsFeatureTable
-* WfsFeatureTable.AxisOrder
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [WfsFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.html)
+* [WfsFeatureTable.AxisOrder](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.AxisOrder.html)
 * WfsLayerInfo
 * WfsService
 * WfsServiceInfo

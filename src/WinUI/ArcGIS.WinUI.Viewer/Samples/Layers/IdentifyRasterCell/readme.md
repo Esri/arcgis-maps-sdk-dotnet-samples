@@ -22,11 +22,11 @@ Tap or move your cursor over an area of the raster to identify a raster cell and
 
 ## Relevant API
 
-* GeoView.IdentifyLayerAsync
-* IdentifyLayerResult
-* RasterCell
+* [GeoView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayerAsync.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [RasterCell](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterCell.html)
 * RasterCell.Attributes
-* RasterLayer
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## Offline data
 

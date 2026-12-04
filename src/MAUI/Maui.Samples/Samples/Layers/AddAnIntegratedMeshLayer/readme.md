@@ -21,7 +21,7 @@ After launching the sample, watch the integrated mesh layer load in place. Navig
 
 ## Relevant API
 
-* IntegratedMeshLayer
+* [IntegratedMeshLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.IntegratedMeshLayer.html)
 
 ## About the data
 

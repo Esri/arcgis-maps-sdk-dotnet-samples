@@ -21,8 +21,8 @@ Use the slider to rotate the map.
 ## Relevant API
 
 * Compass
-* Map
-* MapView
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
 
 ## Tags
 

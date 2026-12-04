@@ -24,18 +24,18 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 ## Relevant API
 
-* ArcadeExpression
-* FeatureFenceParameters
-* FenceGeotrigger
+* [ArcadeExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcadeExpression.html)
+* [FeatureFenceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FeatureFenceParameters.html)
+* [FenceGeotrigger](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceGeotrigger.html)
 * FenceGeotriggerNotificationInfo
-* FenceRuleType
-* GeoElement
-* Geotrigger
-* GeotriggerFeed
-* GeotriggerMonitor
-* GeotriggerNotificationInfo
-* ServiceFeatureTable
-* SimulatedLocationDataSource
+* [FenceRuleType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceRuleType.html)
+* [GeoElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.html)
+* [Geotrigger](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.Geotrigger.html)
+* [GeotriggerFeed](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.GeotriggerFeed.html)
+* [GeotriggerMonitor](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.GeotriggerMonitor.html)
+* [GeotriggerNotificationInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.GeotriggerNotificationInfo.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.SimulatedLocationDataSource.html)
 
 ## About the data
 

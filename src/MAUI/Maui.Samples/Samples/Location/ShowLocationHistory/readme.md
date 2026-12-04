@@ -24,14 +24,14 @@ Tap 'Start tracking' to start tracking your location, which will appear as point
 ## Relevant API
 
 * Location.Position
-* LocationDataSource
+* [LocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.LocationDataSource.html)
 * LocationDataSource.LocationChanged
 * LocationDataSource.UpdateLocation
-* LocationDisplay.AutoPanMode
-* LocationDisplay.DataSource
-* LocationDisplay.IsEnabled
-* MapView.LocationDisplay
-* SimulatedLocationDataSource
+* [LocationDisplay.AutoPanMode](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.AutoPanMode.html)
+* [LocationDisplay.DataSource](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.DataSource.html)
+* [LocationDisplay.IsEnabled](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.IsEnabled.html)
+* [MapView.LocationDisplay](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.LocationDisplay.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.SimulatedLocationDataSource.html)
 
 ## About the data
 

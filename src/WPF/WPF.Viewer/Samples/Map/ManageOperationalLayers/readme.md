@@ -23,10 +23,10 @@ The second list shows layers that have been removed from the map. Click one to a
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* Map
-* MapView
-* MapView.OperationalLayers
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
+* [MapView.OperationalLayers](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.GeoModel.OperationalLayers.html)
 
 ## Additional information
 

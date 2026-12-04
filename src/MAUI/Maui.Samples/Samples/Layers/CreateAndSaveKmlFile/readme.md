@@ -27,13 +27,13 @@ Tap on one of the buttons in the middle row to start adding a geometry. Tap on t
 
 ## Relevant API
 
-* GeometryEditor
-* GeometryEngine.Project
-* KmlDataset
+* [GeometryEditor](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Editing.GeometryEditor.html)
+* [GeometryEngine.Project](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Project.html)
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
 * KmlDocument
-* KmlGeometry
-* KmlLayer
-* KmlNode.SaveAsASync
+* [KmlGeometry](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlPlacemark.KmlGeometry.html)
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
+* [KmlNode.SaveAsASync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.SaveAsAsync.html)
 * KmlPlacemark
 * KmlStyle
 

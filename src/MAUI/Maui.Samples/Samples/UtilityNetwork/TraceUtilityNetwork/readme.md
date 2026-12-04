@@ -33,21 +33,21 @@ Tap on one or more features while 'Add starting locations' or 'Add barriers' is 
 ## Relevant API
 
 * FractionAlong
-* ServiceGeodatabase
-* UtilityAssetType
+* [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
+* [UtilityAssetType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssetType.html)
 * UtilityDomainNetwork
-* UtilityElement
+* [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
 * UtilityElementTraceResult
-* UtilityNetwork
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 * UtilityNetworkDefinition
 * UtilityNetworkSource
 * UtilityTerminal
 * UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceParameters
+* [UtilityTraceConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceConfiguration.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
 * UtilityTraceResult
 * UtilityTraceType
-* UtilityTraversability
+* [UtilityTraversability](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraversability.html)
 
 ## About the data
 

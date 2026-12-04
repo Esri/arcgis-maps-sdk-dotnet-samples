@@ -22,7 +22,7 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
-* MapView
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
 * OverviewMap
 
 ## About the data

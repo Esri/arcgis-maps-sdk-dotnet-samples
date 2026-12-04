@@ -24,13 +24,13 @@ Maps can be created programmatically in code and then serialized and saved as an
 
 ## Relevant API
 
-* AuthenticationManager
-* ChallengeHandler
+* [AuthenticationManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.html)
+* [ChallengeHandler](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.ChallengeHandler.html)
 * GenerateCredentialAsync
 * IOAuthAuthorizeHandler
-* Map
-* Map.SaveAsAsync
-* Portal
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [Map.SaveAsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.SaveAsAsync.html)
+* [Portal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
 
 ## Tags
 

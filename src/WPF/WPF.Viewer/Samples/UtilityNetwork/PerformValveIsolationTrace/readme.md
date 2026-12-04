@@ -38,19 +38,19 @@ Tap on one or more features to use as filter barriers or create and set the conf
 ## Relevant API
 
 * FractionAlong
-* ServiceGeodatabase
-* UtilityCategory
-* UtilityCategoryComparison
+* [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
+* [UtilityCategory](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityCategory.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityCategoryComparison.html)
 * UtilityCategoryComparisonOperator
 * UtilityDomainNetwork
-* UtilityElement
+* [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
 * UtilityElementTraceResult
-* UtilityNetwork
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
 * UtilityNetworkDefinition
 * UtilityTerminal
 * UtilityTier
-* UtilityTraceFilter
-* UtilityTraceParameters
+* [UtilityTraceFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceFilter.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityTraceParameters.html)
 * UtilityTraceResult
 * UtilityTraceType
 

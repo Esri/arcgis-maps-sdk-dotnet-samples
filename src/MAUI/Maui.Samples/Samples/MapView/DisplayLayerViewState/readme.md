@@ -22,9 +22,9 @@ Tap the *Load layer* button to add a feature layer to the map. The current view 
 ## Relevant API
 
 * LayerViewStateChanged
-* LayerViewStateChangedEventArgs
-* Map
-* MapView
+* [LayerViewStateChangedEventArgs](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.LayerViewStateChangedEventArgs.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 
 ## About the data
 

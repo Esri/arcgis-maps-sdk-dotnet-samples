@@ -25,13 +25,13 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 
 ## Relevant API
 
-* ArcGISStreamService
-* ArcGISStreamServiceFilter
+* [ArcGISStreamService](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.ArcGISStreamService.html)
+* [ArcGISStreamServiceFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.ArcGISStreamServiceFilter.html)
 * ConnectionStatus
-* DynamicEntity
-* DynamicEntityLayer
+* [DynamicEntity](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.DynamicEntityLayer.html)
 * DynamicEntityPurgeOptions
-* TrackDisplayProperties
+* [TrackDisplayProperties](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.TrackDisplayProperties.html)
 
 ## About the data
 

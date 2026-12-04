@@ -27,7 +27,7 @@ The Local Server and local map service will automatically be started and, once r
 
 ## Relevant API
 
-* ArcGISMapImageLayer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
 * LocalMapService
 * LocalServer
 * LocalServerStatus

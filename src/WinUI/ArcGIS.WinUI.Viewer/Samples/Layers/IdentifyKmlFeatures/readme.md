@@ -28,9 +28,9 @@ Note: There are several types of KML features. This sample only identifies featu
 
 ## Relevant API
 
-* GeoView.IdentifyLayerAsync
-* IdentifyLayerResult
-* KmlLayer
+* [GeoView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayerAsync.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
 * KmlPlacemark
 * KmlPlacemark.BalloonContent
 

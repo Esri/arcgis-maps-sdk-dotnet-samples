@@ -26,12 +26,12 @@ Tap the `Draw clusters` button to set new feature reduction object on the featur
 
 ## Relevant API
 
-* AggregateGeoElement
-* ClassBreaksRenderer
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
+* [AggregateGeoElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Reduction.AggregateGeoElement.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreaksRenderer.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FeatureReduction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Reduction.FeatureReduction.html)
+* [GeoElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
 * PopupViewer
 
 ## About the data

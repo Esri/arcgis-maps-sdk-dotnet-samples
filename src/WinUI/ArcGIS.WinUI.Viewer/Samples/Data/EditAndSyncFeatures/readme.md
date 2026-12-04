@@ -25,12 +25,12 @@ Pan and zoom to position the red rectangle around the area you want to take offl
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureTable
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* GeodatabaseSyncTask
-* SyncGeodatabaseJob
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.html)
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseJob.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseParameters.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GeodatabaseSyncTask.html)
+* [SyncGeodatabaseJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncGeodatabaseJob.html)
 * SyncGeodatabaseParameters
 * SyncLayerOption
 

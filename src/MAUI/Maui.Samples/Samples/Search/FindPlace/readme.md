@@ -33,9 +33,9 @@ Choose a type of place in the first field and an area to search within in the se
 
 ## Relevant API
 
-* GeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.GeocodeParameters.html)
 * GeocodeResult
-* LocatorTask
+* [LocatorTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.LocatorTask.html)
 * SuggestParameters
 * SuggestResult
 

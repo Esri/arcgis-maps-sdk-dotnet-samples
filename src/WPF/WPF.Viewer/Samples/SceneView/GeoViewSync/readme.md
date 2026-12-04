@@ -20,12 +20,12 @@ Interact with the MapView or SceneView by zooming or panning. The other MapView 
 
 ## Relevant API
 
-* GeoView
-* GeoView.NavigationCompleted
-* GeoView.ViewpointChanged
+* [GeoView](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.html)
+* [GeoView.NavigationCompleted](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.NavigationCompleted.html)
+* [GeoView.ViewpointChanged](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.ViewpointChanged.html)
 * GetCurrentViewPoint
-* MapView
-* SceneView
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 * SetViewPoint
 
 ## About the data

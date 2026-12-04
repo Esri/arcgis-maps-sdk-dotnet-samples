@@ -23,10 +23,10 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 
 ## Relevant API
 
-* CalloutDefinition
-* GeometryEngine.Project
+* [CalloutDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.CalloutDefinition.html)
+* [GeometryEngine.Project](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Project.html)
 * GeoViewTappedEventArgs
-* MapView.GeoViewTapped
+* [MapView.GeoViewTapped](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.GeoViewTapped.html)
 * MapView.ShowCalloutAt
 
 ## Tags

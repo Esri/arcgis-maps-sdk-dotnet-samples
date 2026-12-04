@@ -27,11 +27,11 @@ Start the app. It will display an offline map, check for available updates, and 
 
 ## Relevant API
 
-* MobileMapPackage
+* [MobileMapPackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileMapPackage.html)
 * OfflineMapSyncJob
 * OfflineMapSyncParameters
 * OfflineMapSyncResult
-* OfflineMapSyncTask
+* [OfflineMapSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncTask.html)
 * OfflineMapUpdatesInfo
 
 ## Offline data

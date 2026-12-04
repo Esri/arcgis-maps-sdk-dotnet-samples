@@ -28,17 +28,17 @@ Tap 'Navigate' to simulate traveling and to receive directions from a preset sta
 
 ## Relevant API
 
-* DestinationStatus
-* DirectionManeuver
-* Location
-* LocationDataSource
-* ReroutingStrategy
-* Route
-* RouteParameters
-* RouteTask
-* RouteTracker
-* Stop
-* VoiceGuidance
+* [DestinationStatus](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Navigation.DestinationStatus.html)
+* [DirectionManeuver](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.DirectionManeuver.html)
+* [Location](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.Location.html)
+* [LocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.LocationDataSource.html)
+* [ReroutingStrategy](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Navigation.ReroutingStrategy.html)
+* [Route](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.html)
+* [RouteParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.html)
+* [RouteTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteTask.html)
+* [RouteTracker](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Navigation.RouteTracker.html)
+* [Stop](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Stop.html)
+* [VoiceGuidance](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Navigation.VoiceGuidance.html)
 
 ## About the data
 

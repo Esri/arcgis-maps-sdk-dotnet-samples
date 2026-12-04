@@ -45,23 +45,23 @@ Tap 'Add stop' to add stops to the route. Tap 'Add barrier' to add areas that ca
 
 ## Relevant API
 
-* DirectionManeuver
-* PolygonBarrier
-* Route
-* Route.DirectionManeuver
-* Route.RouteGeometry
-* RouteParameters.ClearPolygonBarriers
-* RouteParameters.FindBestSequence
-* RouteParameters.PreserveFirstStop
-* RouteParameters.PreserveLastStop
-* RouteParameters.ReturnDirections
-* RouteParameters.ReturnStops
-* RouteParameters.SetPolygonBarriers
-* RouteResult
-* RouteResult.Routes
-* RouteTask
-* Stop
-* Stop.Name
+* [DirectionManeuver](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.DirectionManeuver.html)
+* [PolygonBarrier](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.PolygonBarrier.html)
+* [Route](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.html)
+* [Route.DirectionManeuvers](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.DirectionManeuvers.html)
+* [Route.RouteGeometry](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.RouteGeometry.html)
+* [RouteParameters.ClearPolygonBarriers](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.ClearPolygonBarriers.html)
+* [RouteParameters.FindBestSequence](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.FindBestSequence.html)
+* [RouteParameters.PreserveFirstStop](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.PreserveFirstStop.html)
+* [RouteParameters.PreserveLastStop](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.PreserveLastStop.html)
+* [RouteParameters.ReturnDirections](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.ReturnDirections.html)
+* [RouteParameters.ReturnStops](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.ReturnStops.html)
+* [RouteParameters.SetPolygonBarriers](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.SetPolygonBarriers.html)
+* [RouteResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteResult.html)
+* [RouteResult.Routes](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteResult.Routes.html)
+* [RouteTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteTask.html)
+* [Stop](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Stop.html)
+* [Stop.Name](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Stop.Name.html)
 
 ## About the data
 

@@ -29,13 +29,13 @@ Tap a feature on the map to open a sheet displaying the feature form. Select for
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureForm
-* FeatureLayer
-* FieldFormElement
-* GroupFormElement
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [ArcGISFeature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ArcGISFeature.html)
+* [FeatureForm](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureForms.FeatureForm.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FieldFormElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureForms.FieldFormElement.html)
+* [GroupFormElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureForms.GroupFormElement.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
 
 ## About the data
 

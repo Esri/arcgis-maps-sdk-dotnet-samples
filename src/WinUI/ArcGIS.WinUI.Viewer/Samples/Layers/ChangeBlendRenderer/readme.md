@@ -24,10 +24,10 @@ Choose and adjust the altitude, azimuth, slope type, and color ramp type setting
 
 ## Relevant API
 
-* BlendRenderer
-* ColorRamp
-* Raster
-* RasterLayer
+* [BlendRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.BlendRenderer.html)
+* [ColorRamp](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ColorRamp.html)
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## Offline data
 

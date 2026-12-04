@@ -22,10 +22,10 @@ Zoom to any extent. Then tap the generate button to generate a geodatabase of fe
 
 ## Relevant API
 
-* GenerateGeodatabaseReplicaJob
-* GenerateGeodatabaseReplicaParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseJob.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseParameters.html)
+* [Geodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GeodatabaseSyncTask.html)
 
 ## Tags
 

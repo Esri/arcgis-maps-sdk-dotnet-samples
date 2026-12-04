@@ -22,8 +22,8 @@ The application loads with a map whose maximum extent has been set to the border
 
 ## Relevant API
 
-* Envelope
-* Map
+* [Envelope](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Envelope.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 
 ## Tags
 

@@ -21,9 +21,9 @@ Click on a feature in the map. All features within a given tolerance (in pixels)
 
 ## Relevant API
 
-* Feature
-* FeatureLayer
-* ServiceFeatureTable
+* [Feature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Feature.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 
 ## About the data
 

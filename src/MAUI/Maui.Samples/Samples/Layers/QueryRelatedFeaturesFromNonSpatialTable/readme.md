@@ -25,15 +25,15 @@ Once the map image layer loads, a list view will be populated with comment data 
 
 ## Relevant API
 
-* ArcGISFeature
-* ArcGISMapImageLayer
-* Feature
-* FeatureQueryResult
-* QueryParameters
-* RelatedFeatureQueryResult
-* RelatedQueryParameters
-* RelationshipInfo
-* ServiceFeatureTable
+* [ArcGISFeature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ArcGISFeature.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
+* [Feature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Feature.html)
+* [FeatureQueryResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureQueryResult.html)
+* [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
+* [RelatedFeatureQueryResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.RelatedFeatureQueryResult.html)
+* [RelatedQueryParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.RelatedQueryParameters.html)
+* [RelationshipInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.RelationshipInfo.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 
 ## About the data
 

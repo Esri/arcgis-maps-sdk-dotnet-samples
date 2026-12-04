@@ -20,8 +20,8 @@ Simply launch the sample to see a raster from an image service being used on a m
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## About the data
 

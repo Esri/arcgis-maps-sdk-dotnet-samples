@@ -29,14 +29,14 @@ The sample loads with a map centered on the Isle of Arran, Scotland, and runs a 
 
 ## Relevant API
 
-* ContinuousField
-* GeometryEngine
-* GraphicsOverlay
-* LineOfSight
-* LineOfSightFunction
-* LineOfSightParameters
-* LineOfSightPosition
-* ObserverTargetPairs
+* [ContinuousField](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.ContinuousField.html)
+* [GeometryEngine](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.html)
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
+* [LineOfSight](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.Visibility.LineOfSight.html)
+* [LineOfSightFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.Visibility.LineOfSightFunction.html)
+* [LineOfSightParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.Visibility.LineOfSightParameters.html)
+* [LineOfSightPosition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.Visibility.LineOfSightPosition.html)
+* [ObserverTargetPairs](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Analysis.Visibility.ObserverTargetPairs.html)
 
 ## About the data
 

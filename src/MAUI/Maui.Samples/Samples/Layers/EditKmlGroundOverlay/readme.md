@@ -25,10 +25,10 @@ Use the slider to adjust the opacity of the ground overlay.
 
 ## Relevant API
 
-* KmlDataset
-* KmlGroundOverlay
-* KmlIcon
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
+* [KmlGroundOverlay](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlGroundOverlay.html)
+* [KmlIcon](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlIcon.html)
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
 
 ## Offline data
 

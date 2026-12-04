@@ -21,7 +21,7 @@ The sample starts with a point cloud layer loaded and draped on top of a scene. 
 
 ## Relevant API
 
-* PointCloudLayer
+* [PointCloudLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.PointCloudLayer.html)
 
 ## About the data
 

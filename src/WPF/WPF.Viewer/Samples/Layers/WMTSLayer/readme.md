@@ -28,10 +28,10 @@ To explore layers from a WMTS service:
 
 ## Relevant API
 
-* WmtsLayer
-* WmtsLayerInfo
-* WmtsService
-* WmtsServiceInfo
+* [WmtsLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmtsLayer.html)
+* [WmtsLayerInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmtsLayerInfo.html)
+* [WmtsService](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmtsService.html)
+* [WmtsServiceInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmtsServiceInfo.html)
 
 ## About the data
 

@@ -20,8 +20,8 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* Surface
-* Surface.NavigationConstraint
+* [Surface](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.html)
+* [Surface.NavigationConstraint](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.NavigationConstraint.html#Esri_ArcGISRuntime_Mapping_Surface_NavigationConstraint)
 
 ## About the data
 

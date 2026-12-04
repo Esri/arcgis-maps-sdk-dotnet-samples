@@ -23,13 +23,13 @@ When the vector tiled layer loads, zoom in to the extent you want to export. The
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesJob
-* ExportVectorTilesParameters
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* ItemResourceCache
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISVectorTiledLayer.html)
+* [ExportVectorTilesJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesJob.html)
+* [ExportVectorTilesParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesParameters.html)
+* [ExportVectorTilesResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesResult.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesTask.html)
+* [ItemResourceCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesResult.ItemResourceCache.html)
+* [VectorTileCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.VectorTileCache.html)
 
 ## Additional information
 

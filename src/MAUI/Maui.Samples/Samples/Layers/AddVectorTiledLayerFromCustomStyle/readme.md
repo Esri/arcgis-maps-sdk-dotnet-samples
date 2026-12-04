@@ -28,12 +28,12 @@ Pan and zoom to explore the vector tile basemap.
 
 ## Relevant API
 
-* ExportVectorTilesJob
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* VectorTileCache
-* VectorTiledLayer
-* VectorTilesTask
+* [ExportVectorTilesJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesJob.html)
+* [ExportVectorTilesResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesResult.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesTask.html)
+* [VectorTileCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.VectorTileCache.html)
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISVectorTiledLayer.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportVectorTilesTask.html)
 
 ## Tags
 

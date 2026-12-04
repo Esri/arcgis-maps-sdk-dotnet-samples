@@ -21,9 +21,9 @@ Use the button in the control panel to change the renderer on the feature layer.
 
 ## Relevant API
 
-* FeatureLayer.Renderer
-* ServiceFeatureTable
-* SimpleRenderer
+* [FeatureLayer.Renderer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.Renderer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [SimpleRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleRenderer.html)
 
 ## About the data
 

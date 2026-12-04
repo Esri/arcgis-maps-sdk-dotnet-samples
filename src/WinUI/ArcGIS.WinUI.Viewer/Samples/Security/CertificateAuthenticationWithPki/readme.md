@@ -25,7 +25,7 @@ Provide a URL to a PKI-enabled server, then use the certificate selection UI to 
 
 ## Relevant API
 
-* CertificateCredential
+* [CertificateCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.CertificateCredential.html)
 
 ## Additional information
 

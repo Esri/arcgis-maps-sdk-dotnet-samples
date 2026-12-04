@@ -18,9 +18,9 @@ Click anywhere on the map. A callout will display the clicked location's coordin
 
 ## Relevant API
 
-* GeometryEngine
-* Point
-* SpatialReference
+* [GeometryEngine](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.html)
+* [Point](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.MapPoint.html)
+* [SpatialReference](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.SpatialReference.html)
 
 ## Additional information
 

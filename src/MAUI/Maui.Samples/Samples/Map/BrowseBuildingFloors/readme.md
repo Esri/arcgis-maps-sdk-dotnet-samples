@@ -28,11 +28,11 @@ Use the combo box to browse different floor levels in the facility. Only the sel
 
 ## Relevant API
 
-* FloorAware
-* FloorLevel
-* FloorManager
-* Map
-* PortalItem
+* [FloorAware](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Floor.IFloorAware.html)
+* [FloorLevel](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Floor.FloorLevel.html)
+* [FloorManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Floor.FloorManager.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## About the data
 

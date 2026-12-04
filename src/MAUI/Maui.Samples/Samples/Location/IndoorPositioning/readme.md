@@ -25,13 +25,13 @@ When there is no IPS beacons nearby, or other errors occur while initializing th
 
 ## Relevant API
 
-* IndoorPositioningDefinition
-* IndoorsLocationDataSource
-* Location
-* LocationDisplay
-* LocationDisplayAutoPanMode
-* Map
-* MapView
+* [IndoorPositioningDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.IndoorPositioningDefinition.html)
+* [IndoorsLocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.IndoorsLocationDataSource.html)
+* [Location](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.Location.html)
+* [LocationDisplay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.html)
+* [LocationDisplayAutoPanMode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplayAutoPanMode.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 
 ## About the data
 

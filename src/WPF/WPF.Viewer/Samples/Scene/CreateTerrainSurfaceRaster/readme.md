@@ -20,8 +20,8 @@ When loaded, the sample will show a scene with a terrain surface applied. Pan an
 
 ## Relevant API
 
-* RasterElevationSource
-* Surface
+* [RasterElevationSource](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterElevationSource.html)
+* [Surface](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.html)
 
 ## Additional information
 

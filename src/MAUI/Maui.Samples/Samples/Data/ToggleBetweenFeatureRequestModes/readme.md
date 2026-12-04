@@ -21,13 +21,13 @@ Run the sample and use the radio buttons to change what feature request modes yo
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureRequestMode.ManualCache
-* FeatureRequestMode.NoCache
-* FeatureRequestMode.OnInteractionCache
-* ServiceFeatureTable
-* ServiceFeatureTable.FeatureRequestMode
-* ServiceFeatureTable.PopulateFromServiceAsync
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FeatureRequestMode.ManualCache](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [FeatureRequestMode.NoCache](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [FeatureRequestMode.OnInteractionCache](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [ServiceFeatureTable.FeatureRequestMode](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.FeatureRequestMode.html)
+* [ServiceFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.PopulateFromServiceAsync.html)
 
 ## About the data
 

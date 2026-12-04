@@ -41,10 +41,10 @@ When the `GenerateOfflineMapJob` is started it will check whether `GenerateOffli
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
+* [GenerateOfflineMapJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapJob.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapResult.html)
+* [OfflineMapTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapTask.html)
 
 ## Offline data
 

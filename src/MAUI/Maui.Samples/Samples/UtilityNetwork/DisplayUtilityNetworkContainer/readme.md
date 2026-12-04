@@ -31,12 +31,12 @@ Tap on a container feature to show all features inside the container. The contai
 
 ## Relevant API
 
-* SubtypeFeatureLayer
-* UtilityAssociation
-* UtilityAssociationType
-* UtilityElement
-* UtilityNetwork
-* UtilityNetworkDefinition  
+* [SubtypeFeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.SubtypeFeatureLayer.html)
+* [UtilityAssociation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssociation.html)
+* [UtilityAssociationType](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityAssociationType.html)
+* [UtilityElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityElement.html)
+* [UtilityNetwork](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetwork.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UtilityNetworks.UtilityNetworkDefinition.html)  
 
 ## About the data
 

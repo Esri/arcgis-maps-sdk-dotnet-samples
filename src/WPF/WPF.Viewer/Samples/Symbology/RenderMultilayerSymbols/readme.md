@@ -23,15 +23,15 @@ The sample loads multilayer symbols for points, polylines, and polygons.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MultiLayerPoint
-* MultiLayerPolygon
-* MultiLayerPolyline
-* PictureMarkerSymbolLayer
-* SolidFillSymbolLayer
-* SolidStrokeSymbolLayer
-* VectorMarkerSymbolLayer
+* [Graphic](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Graphic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
+* [MultilayerPointSymbol](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.MultilayerPointSymbol.html)
+* [MultilayerPolygonSymbol](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.MultilayerPolygonSymbol.html)
+* [MultilayerPolylineSymbol](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.MultilayerPolylineSymbol.html)
+* [PictureMarkerSymbolLayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.PictureMarkerSymbolLayer.html)
+* [SolidFillSymbolLayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SolidFillSymbolLayer.html)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SolidStrokeSymbolLayer.html)
+* [VectorMarkerSymbolLayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.VectorMarkerSymbolLayer.html)
 
 ## Tags
 

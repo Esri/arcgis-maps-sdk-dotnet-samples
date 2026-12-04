@@ -24,10 +24,10 @@ Click 'find service area' to calculate and display the service area of each faci
 
 ## Relevant API
 
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [ServiceAreaParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaParameters.html)
+* [ServiceAreaPolygon](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaPolygon.html)
+* [ServiceAreaResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaResult.html)
+* [ServiceAreaTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.ServiceAreaTask.html)
 
 ## About the data
 

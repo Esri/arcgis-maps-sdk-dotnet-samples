@@ -22,9 +22,9 @@ For simplicity, the sample comes loaded with a set of suggested addresses. Choos
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
+* [GeocodeParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.GeocodeParameters.html)
+* [GeocodeResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.GeocodeResult.html)
+* [LocatorTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.LocatorTask.html)
 
 ## Additional information
 

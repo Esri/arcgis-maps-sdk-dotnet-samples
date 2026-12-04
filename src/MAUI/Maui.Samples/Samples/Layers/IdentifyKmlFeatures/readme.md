@@ -28,11 +28,11 @@ Note: There are several types of KML features. This sample only identifies featu
 
 ## Relevant API
 
-* GeoView.IdentifyLayerAsync
-* IdentifyLayerResult
-* KmlLayer
-* KmlPlacemark
-* KmlPlacemark.BalloonContent
+* [GeoView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.IdentifyLayerAsync.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
+* [KmlPlacemark](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlPlacemark.html)
+* [KmlNode.BalloonContent](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.BalloonContent.html)
 
 ## About the data
 

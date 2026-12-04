@@ -24,9 +24,9 @@ Run the sample, and a subset of records will be displayed on the map.
 
 ## Relevant API
 
-* QueryParameters
-* ServiceFeatureTable.PopulateFromService
-* TimeExtent
+* [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
+* [ServiceFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.PopulateFromServiceAsync.html)
+* [TimeExtent](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.TimeExtent.html)
 
 ## About the data
 

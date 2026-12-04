@@ -5,7 +5,10 @@ IF "%DOTNET_VERSION%" == "" (
   set DOTNET_VERSION=10.0.404
 )
 IF "%RELEASE_VERSION%" == "" (
-  SET RELEASE_VERSION=300.2.0
+  SET RELEASE_VERSION=300.3.0
+)
+IF "%BUILD_NUM%" == "" (
+  SET BUILD_NUM=0
 )
 
 REM Install the latest dotnet version if not already cached to the build machine
@@ -67,7 +70,7 @@ IF "%ARCGIS_API_KEY%" NEQ "" (
   ECHO ^}^}^} >>%keyFile%
 )
 
-set PUBLISHER=%PUBLISHER:\"="%
+IF DEFINED PUBLISHER set PUBLISHER=%PUBLISHER:\"="%
 %DOTNET_EXE% msbuild %~dp0GenerateApps.msbuild -t:BuildAll -p:BUILD_NUM=%BUILD_NUM% -p:RELEASE_VERSION=%RELEASE_VERSION% -p:PFXSignaturePassword=%PFXSignaturePassword% -p:PFXSignatureFile=%PFXSignatureFile% -p:PackageCertificateThumbprint=%PackageCertificateThumbprint% -p:KeyStoreFile=%KeyStoreFile% -p:KeyPass=%KeyPass% -p:KeyAlias=%KeyAlias%
 SET BUILD_EXIT_CODE=%ERRORLEVEL%
 

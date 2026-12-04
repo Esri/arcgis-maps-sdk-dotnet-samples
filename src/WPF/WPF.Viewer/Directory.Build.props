@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup Condition="'$(BuildStorePackage)' == 'true'">
+    <!-- Set this before the SDK imports NuGet files, separately from unpackaged builds. -->
+    <MSBuildProjectExtensionsPath>$(MSBuildThisFileDirectory)obj\Store\</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,33 @@
+<Project>
+  <PropertyGroup>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsPackageType>MSIX</WindowsPackageType>
+    <GenerateAppxPackageOnBuild>true</GenerateAppxPackageOnBuild>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+    <AppxAutoIncrementPackageRevision>false</AppxAutoIncrementPackageRevision>
+    <AppxBundle>Never</AppxBundle>
+    <UapAppxPackageBuildMode>StoreUpload</UapAppxPackageBuildMode>
+    <AppxPackageDir>$(MSBuildThisFileDirectory)..\..\..\output\WPF-Store\$(RuntimeIdentifier)\</AppxPackageDir>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>false</PublishSingleFile>
+    <OutputPath>bin\Store\$(Platform)\$(Configuration)\</OutputPath>
+    <IntermediateOutputPath>obj\Store\$(Platform)\$(Configuration)\</IntermediateOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools.MSIX" PrivateAssets="all" />
+    <AppxManifest Include="$(MSBuildThisFileDirectory)Package.appxmanifest">
+      <Link>Package.appxmanifest</Link>
+    </AppxManifest>
+    <Content Include="$(MSBuildThisFileDirectory)Images\*.png">
+      <Link>Images\%(Filename)%(Extension)</Link>
+    </Content>
+  </ItemGroup>
+  <Target Name="IncludeStorePackageXamlSource" BeforeTargets="AssignTargetPaths">
+    <!-- Add content after default WPF Page items are evaluated so the XAML is still compiled. -->
+    <ItemGroup>
+      <Content Include="**\*.xaml" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" />
+    </ItemGroup>
+  </Target>
+</Project>

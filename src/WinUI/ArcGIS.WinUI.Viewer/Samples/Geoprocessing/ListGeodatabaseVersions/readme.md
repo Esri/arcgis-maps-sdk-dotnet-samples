@@ -26,7 +26,7 @@ When the sample loads, a list of geodatabase versions and their properties will 
 * [GeoprocessingFeatures](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.html)
 * [GeoprocessingFeatures.Features](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.Features.html)
 * [GeoprocessingJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingJob.html)
-* GeoprocessingJob.GetResultAsync
+* [Job&lt;T&gt;.GetResultAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Job-1.GetResultAsync.html)
 * [GeoprocessingParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameters.html)
 * [GeoprocessingResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingResult.html)
 * [GeoprocessingResult.Outputs](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingResult.Outputs.html)

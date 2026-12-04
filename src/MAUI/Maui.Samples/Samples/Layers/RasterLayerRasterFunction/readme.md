@@ -26,8 +26,8 @@ The raster function is applied automatically when the sample starts and the resu
 
 * [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
 * [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
-* RasterFunction
-* RasterFunctionArguments
+* [RasterFunction](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterFunction.html)
+* [RasterFunctionArguments](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterFunctionArguments.html)
 * [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## About the data

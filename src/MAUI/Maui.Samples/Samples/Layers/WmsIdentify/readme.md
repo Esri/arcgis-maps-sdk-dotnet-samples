@@ -26,9 +26,9 @@ Tap a feature to identify it. The HTML content associated with the feature will 
 
 * [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
 * [IdentifyLayerResult.GeoElements](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.GeoElements.html)
-* [MapView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayerAsync.html#Esri_ArcGISRuntime_UI_Controls_GeoView_IdentifyLayerAsync_Esri_ArcGISRuntime_Mapping_Layer_Windows_Foundation_Point_System_Double_System_Boolean_)
+* [GeoView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.IdentifyLayerAsync.html)
 * [WmsFeature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsFeature.html)
-* WmsFeature.Attributes
+* [GeoElement.Attributes](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.Attributes.html)
 * [WmsLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmsLayer.html)
 
 ## About the data

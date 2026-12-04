@@ -23,7 +23,7 @@ Choose a unit system for the measurement. Tap any location in the scene to start
 
 * [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
 * [ExploratoryLocationDistanceMeasurement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryLocationDistanceMeasurement.html)
-* ExploratoryLocationDistanceMeasurement.MeasurementChanged
+* [ExploratoryLocationDistanceMeasurement.MeasurementChanged](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryLocationDistanceMeasurement.MeasurementChanged.html)
 
 ## Additional information
 

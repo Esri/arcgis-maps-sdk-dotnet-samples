@@ -25,13 +25,13 @@ Wait for the scene layer to load. The original scene layer displays 3D textured 
 
 ## Relevant API
 
-* ArcGISScene
+* [Scene](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.html)
 * [ArcGISSceneLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISSceneLayer.html)
 * [ClassBreaksRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreaksRenderer.html)
 * [MultilayerMeshSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.MultilayerMeshSymbol.html)
 * [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 * [SimpleRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleRenderer.html)
-* SymbolLayerEdges3D
+* [SymbolLayerEdges3D](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolLayerEdges3D.html)
 * [UniqueValueRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.UniqueValueRenderer.html)
 
 ## About the data

@@ -23,10 +23,10 @@ Click 'Start tracking' to start tracking your location, which will appear as poi
 
 ## Relevant API
 
-* Location.Position
+* [Location.Position](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.Location.Position.html)
 * [LocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.LocationDataSource.html)
-* LocationDataSource.LocationChanged
-* LocationDataSource.UpdateLocation
+* [LocationDataSource.LocationChanged](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.LocationDataSource.LocationChanged.html)
+* [LocationDataSource.UpdateLocation](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.LocationDataSource.UpdateLocation.html)
 * [LocationDisplay.AutoPanMode](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.AutoPanMode.html)
 * [LocationDisplay.DataSource](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.DataSource.html)
 * [LocationDisplay.IsEnabled](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.IsEnabled.html)

@@ -25,7 +25,7 @@ Wait for the map image layer to load. Click the button to apply a unique value r
 * [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
 * [ArcGISMapImageSubLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageSublayer.html)
 * [ClassBreaksRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreaksRenderer.html)
-* [ClassBreaksRenderer.ClassBreak](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreak.html)
+* [ClassBreaksRenderer.ClassBreaks](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ClassBreaksRenderer.ClassBreaks.html)
 
 ## About the data
 

@@ -22,7 +22,7 @@ Once the layer loads, the toggle button will be enabled. Tap it to toggle betwee
 
 * [WmsLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmsLayer.html)
 * [WmsSublayer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmsSublayer.html)
-* WmsSublayerInfo
+* [WmsSublayer.SublayerInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmsSublayer.SublayerInfo.html)
 
 ## About the data
 

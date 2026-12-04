@@ -21,15 +21,15 @@ The contents of the KML file are shown in a tree. Select a node to zoom to that 
 
 ## Relevant API
 
-* KmlContainer
+* [KmlContainer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlContainer.html)
 * [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
-* KmlDocument
-* KmlFolder
+* [KmlDocument](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDocument.html)
+* [KmlFolder](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlFolder.html)
 * KmlGroundOverlay
 * [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
-* KmlNetworkLink
+* [KmlNetworkLink](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNetworkLink.html)
 * [KmlNode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.html)
-* KmlPlacemark
+* [KmlPlacemark](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlPlacemark.html)
 * [KmlScreenOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlScreenOverlay.html)
 
 ## About the data

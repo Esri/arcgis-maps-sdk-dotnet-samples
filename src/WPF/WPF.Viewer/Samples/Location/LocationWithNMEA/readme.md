@@ -26,7 +26,7 @@ Tap "Start" to parse the NMEA sentences into a simulated location data source, a
 * [Location](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.Location.html)
 * [LocationDisplay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.html)
 * [NmeaLocationDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.NmeaLocationDataSource.html)
-* NmeaSatelliteInfo
+* [NmeaSatelliteInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Location.NmeaSatelliteInfo.html)
 
 ## About the data
 

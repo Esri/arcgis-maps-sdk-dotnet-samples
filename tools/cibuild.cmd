@@ -27,7 +27,7 @@ REM Configure NuGet
 SET TOOLKIT_DIR=%~dp0..
 %DOTNET_EXE% new nugetconfig --force -o %TOOLKIT_DIR%
 IF "%NUGET_REPO%" NEQ "" IF EXIST "%NUGET_REPO%" (
-%DOTNET_EXE% nuget add source %NUGET_REPO%
+%DOTNET_EXE% nuget add source %NUGET_REPO% --configfile %TOOLKIT_DIR%\nuget.config
 )
 powershell -Command "$config = [xml](Get-Content -Path '%TOOLKIT_DIR%\nuget.config'); $mappings = $config.configuration.AppendChild($config.CreateElement('packageSourceMapping')); $mappings.AppendChild($config.CreateElement('clear')); $config.Save('%TOOLKIT_DIR%/nuget.config');"
 SET NUGET_PACKAGES=%TOOLKIT_DIR%\.nuget\packages

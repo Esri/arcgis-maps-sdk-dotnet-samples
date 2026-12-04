@@ -20,7 +20,7 @@ Pan and zoom around the map. Observe how the status changes from a loading anima
 ## Relevant API
 
 * [DrawStatus](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.DrawStatus.html)
-* DrawStatusChangedEvent
+* [GeoView.DrawStatusChanged](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.DrawStatusChanged.html)
 * DrawStatusChangedListener
 * [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 * [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)

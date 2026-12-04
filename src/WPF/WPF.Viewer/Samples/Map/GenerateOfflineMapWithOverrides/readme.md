@@ -47,7 +47,7 @@ After you have set up the overrides to your liking, click the "Generate offline 
 
 * [ExportTileCacheParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportTileCacheParameters.html)
 * [GenerateGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseParameters.html)
-* GenerateLayerOption
+* [GenerateLayerOption](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateLayerOption.html)
 * [GenerateOfflineMapJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapJob.html)
 * [GenerateOfflineMapParameterOverrides](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameterOverrides.html)
 * [GenerateOfflineMapParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameters.html)

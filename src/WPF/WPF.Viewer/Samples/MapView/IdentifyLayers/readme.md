@@ -21,9 +21,9 @@ Tap to identify features. An alert will show all layers with features under the 
 ## Relevant API
 
 * [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
-* [IdentifyLayerResult.LayerContent.Name](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ElevationSource.Name.html)
+* [ILayerContent.Name](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ILayerContent.Name.html)
 * [IdentifyLayerResult.SublayerResults](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.SublayerResults.html)
-* [MapView.IdentifyLayersAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayersAsync.html#Esri_ArcGISRuntime_UI_Controls_GeoView_IdentifyLayersAsync_Windows_Foundation_Point_System_Double_System_Boolean_)
+* [GeoView.IdentifyLayersAsync](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayersAsync.html)
 
 ## Additional information
 

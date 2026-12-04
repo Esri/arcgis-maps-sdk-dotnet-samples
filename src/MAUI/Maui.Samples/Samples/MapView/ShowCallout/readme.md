@@ -25,9 +25,9 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 
 * [CalloutDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.CalloutDefinition.html)
 * [GeometryEngine.Project](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Project.html)
-* GeoViewTappedEventArgs
-* [MapView.GeoViewTapped](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.GeoViewTapped.html)
-* MapView.ShowCalloutAt
+* [GeoViewInputEventArgs](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoViewInputEventArgs.html)
+* [GeoView.GeoViewTapped](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GeoViewTapped.html)
+* [GeoView.ShowCalloutAt](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.ShowCalloutAt.html)
 
 ## Tags
 

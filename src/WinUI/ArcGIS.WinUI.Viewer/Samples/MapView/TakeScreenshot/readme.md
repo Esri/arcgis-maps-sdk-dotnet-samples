@@ -24,7 +24,7 @@ Pan and zoom to find an interesting location, then use the button to take a scre
 * [GeoView.DrawStatusChanged](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.DrawStatusChanged.html)
 * [GeoView.ExportImageAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.ExportImageAsync.html)
 * [RuntimeImage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.RuntimeImage.html)
-* RuntimeImage.ToImageSourceAsync
+* [RuntimeImageExtensions.ToImageSourceAsync](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.RuntimeImageExtensions.ToImageSourceAsync.html)
 
 ## Tags
 

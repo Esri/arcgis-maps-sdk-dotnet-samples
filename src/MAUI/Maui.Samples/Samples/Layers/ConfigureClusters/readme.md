@@ -32,7 +32,7 @@ Tap the `Draw clusters` button to set new feature reduction object on the featur
 * [FeatureReduction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Reduction.FeatureReduction.html)
 * [GeoElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.html)
 * [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
-* PopupViewer
+* [PopupViewer](https://github.com/Esri/arcgis-maps-sdk-dotnet-toolkit/blob/main/docs/popup-viewer.md)
 
 ## About the data
 

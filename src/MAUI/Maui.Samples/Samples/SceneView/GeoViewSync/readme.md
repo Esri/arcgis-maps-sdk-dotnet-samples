@@ -23,10 +23,10 @@ Interact with the MapView or SceneView by zooming or panning. The other MapView 
 * [GeoView](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.html)
 * [GeoView.NavigationCompleted](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.NavigationCompleted.html)
 * [GeoView.ViewpointChanged](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.ViewpointChanged.html)
-* GetCurrentViewPoint
+* [GeoView.GetCurrentViewpoint](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GetCurrentViewpoint.html)
 * [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 * [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
-* SetViewPoint
+* [GeoView.SetViewpoint](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.SetViewpoint.html)
 
 ## About the data
 

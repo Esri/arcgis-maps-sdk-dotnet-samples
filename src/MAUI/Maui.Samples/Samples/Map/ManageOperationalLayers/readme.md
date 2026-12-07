@@ -24,9 +24,9 @@ The second list shows layers that have been removed from the map. Tap one to add
 ## Relevant API
 
 * [ArcGISMapImageLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISMapImageLayer.html)
+* [GeoModel.OperationalLayers](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.GeoModel.OperationalLayers.html)
 * [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 * [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
-* [GeoModel.OperationalLayers](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.GeoModel.OperationalLayers.html)
 
 ## Additional information
 

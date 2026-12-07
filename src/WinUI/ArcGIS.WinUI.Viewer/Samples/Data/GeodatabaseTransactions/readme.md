@@ -22,11 +22,11 @@ Tap on the map to add multiple types of features. To apply edits directly, unche
 
 ## Relevant API
 
-* [Geodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.html)
 * [Geodatabase.BeginTransaction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.BeginTransaction.html)
 * [Geodatabase.CommitTransaction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.CommitTransaction.html)
 * [Geodatabase.IsInTransaction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.IsInTransaction.html)
 * [Geodatabase.RollbackTransaction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.RollbackTransaction.html)
+* [Geodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.html)
 * [GeometryEditor](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Editing.GeometryEditor.html)
 
 ## Offline data

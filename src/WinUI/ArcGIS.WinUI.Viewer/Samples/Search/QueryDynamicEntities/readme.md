@@ -27,8 +27,8 @@ Tap the "Query Flights" button and select a query to perform from the menu. Once
 
 ## Relevant API
 
-* [DynamicEntity](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.html)
 * [DynamicEntity.DynamicEntityChanged](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.DynamicEntityChanged.html)
+* [DynamicEntity](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.html)
 * [DynamicEntityDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSource.html)
 * [DynamicEntityDataSourceInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSourceInfo.html)
 * [DynamicEntityLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.DynamicEntityLayer.html)

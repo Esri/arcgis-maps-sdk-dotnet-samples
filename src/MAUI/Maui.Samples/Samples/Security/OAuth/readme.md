@@ -22,8 +22,8 @@ When you run the sample, the app will load a web map which contains premium cont
 ## Relevant API
 
 * [AuthenticationManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.html)
-* [OAuthUserCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserCredential.html)
 * [OAuthUserConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserConfiguration.html)
+* [OAuthUserCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserCredential.html)
 * [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## Additional information

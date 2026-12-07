@@ -23,8 +23,8 @@ Pan and zoom to see features within the current map extent.
 
 * [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
 * [GeoView.NavigationCompleted](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.NavigationCompleted.html)
-* [WfsFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.html)
 * [WfsFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.PopulateFromServiceAsync.html)
+* [WfsFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.html)
 
 ## About the data
 

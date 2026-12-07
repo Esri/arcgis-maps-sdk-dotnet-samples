@@ -27,10 +27,10 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 
 * [ArcGISStreamService](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.ArcGISStreamService.html)
 * [ArcGISStreamServiceFilter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.ArcGISStreamServiceFilter.html)
-* [DynamicEntityDataSource.ConnectionStatus](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSource.ConnectionStatus.html)
 * [DynamicEntity](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.html)
-* [DynamicEntityLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.DynamicEntityLayer.html)
+* [DynamicEntityDataSource.ConnectionStatus](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSource.ConnectionStatus.html)
 * [DynamicEntityDataSource.DynamicEntityPurged](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSource.DynamicEntityPurged.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.DynamicEntityLayer.html)
 * [TrackDisplayProperties](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.TrackDisplayProperties.html)
 
 ## About the data

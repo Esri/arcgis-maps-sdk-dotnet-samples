@@ -36,4 +36,4 @@ The map shows U.S. states symbolized by subregion. Symbols are defined for *Paci
 
 ## Tags
 
-draw, renderer, symbol, symbology, values 
+draw, renderer, symbol, symbology, values

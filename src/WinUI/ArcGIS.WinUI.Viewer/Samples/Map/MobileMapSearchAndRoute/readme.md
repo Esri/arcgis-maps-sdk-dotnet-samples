@@ -6,7 +6,7 @@ Display maps and use locators to enable search and routing offline using a Mobil
 
 ## Use case
 
-Mobile map packages make it easy to transmit and store the necessary components for an offline map experience including: transportation networks (for routing/navigation), locators (address search, forward and reverse geocoding), and maps. 
+Mobile map packages make it easy to transmit and store the necessary components for an offline map experience including: transportation networks (for routing/navigation), locators (address search, forward and reverse geocoding), and maps.
 
 A field worker might download a mobile map package to support their operations while working offline.
 

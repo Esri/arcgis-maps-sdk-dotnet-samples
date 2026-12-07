@@ -25,10 +25,10 @@ Tap a feature to load its attachments. Use the buttons to save, delete, or add a
 ## Relevant API
 
 * [ApplyEditsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.ApplyEditsAsync.html#Esri_ArcGISRuntime_Data_ServiceFeatureTable_ApplyEditsAsync)
+* [Attachment.GetDataAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Attachment.GetDataAsync.html)
+* [AttachmentsFormElement.FetchAttachmentsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureForms.AttachmentsFormElement.FetchAttachmentsAsync.html)
 * [DeleteAttachmentAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ArcGISFeature.DeleteAttachmentAsync.html)
 * [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
-* [AttachmentsFormElement.FetchAttachmentsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureForms.AttachmentsFormElement.FetchAttachmentsAsync.html)
-* [Attachment.GetDataAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Attachment.GetDataAsync.html)
 * [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 * [UpdateFeatureAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.UpdateFeatureAsync.html)
 

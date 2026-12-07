@@ -22,7 +22,6 @@
         "ExportVectorTilesJob",
         "ExportVectorTilesResult",
         "ExportVectorTilesTask",
-        "ExportVectorTilesTask",
         "VectorTileCache"
     ],
     "snippets": [

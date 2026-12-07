@@ -19,8 +19,8 @@ Select one of the three available atmosphere effects. The sky will change to dis
 
 ## Relevant API
 
-* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 * [SceneView.AtmosphereEffect](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.SceneView.AtmosphereEffect.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 
 ## Additional information
 

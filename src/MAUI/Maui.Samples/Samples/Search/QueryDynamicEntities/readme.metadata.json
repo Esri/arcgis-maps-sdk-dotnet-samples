@@ -21,7 +21,7 @@
     "redirect_from": [],
     "relevant_apis": [
         "DynamicEntity",
-        "DynamicEntityChangedInfo",
+        "DynamicEntity.DynamicEntityChanged",
         "DynamicEntityDataSource",
         "DynamicEntityDataSourceInfo",
         "DynamicEntityLayer",

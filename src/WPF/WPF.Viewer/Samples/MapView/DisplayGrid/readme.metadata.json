@@ -26,13 +26,13 @@
     "relevant_apis": [
         "Grid",
         "LatitudeLongitudeGrid",
-        "MGRSGrid",
         "MapView",
+        "MgrsGrid",
         "SceneView",
         "SimpleLineSymbol",
         "TextSymbol",
-        "USNGGrid",
-        "UTMGrid"
+        "UsngGrid",
+        "UtmGrid"
     ],
     "snippets": [
         "DisplayGrid.xaml.cs",

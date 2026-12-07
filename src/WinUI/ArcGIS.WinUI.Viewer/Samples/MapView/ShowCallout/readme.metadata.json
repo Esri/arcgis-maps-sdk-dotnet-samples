@@ -22,10 +22,10 @@
     ],
     "relevant_apis": [
         "CalloutDefinition",
-        "GeoViewTappedEventArgs",
-        "GeometryEngine.Project",
-        "MapView.GeoViewTapped",
-        "MapView.ShowCalloutAt"
+        "GeoView.GeoViewTapped",
+        "GeoView.ShowCalloutAt",
+        "GeoViewInputEventArgs",
+        "GeometryEngine.Project"
     ],
     "snippets": [
         "ShowCallout.xaml.cs",

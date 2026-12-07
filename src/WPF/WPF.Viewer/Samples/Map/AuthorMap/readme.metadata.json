@@ -20,8 +20,8 @@
     ],
     "relevant_apis": [
         "AuthenticationManager",
+        "AuthenticationManager.GetCredentialAsync",
         "ChallengeHandler",
-        "GenerateCredentialAsync",
         "IOAuthAuthorizeHandler",
         "Map",
         "Map.SaveAsAsync",

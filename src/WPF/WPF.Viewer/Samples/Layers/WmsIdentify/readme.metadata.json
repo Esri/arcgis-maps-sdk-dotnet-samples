@@ -18,11 +18,11 @@
         "/net/latest/wpf/sample-code/identify-wms-features.htm"
     ],
     "relevant_apis": [
+        "GeoElement.Attributes",
+        "GeoView.IdentifyLayerAsync",
         "IdentifyLayerResult",
         "IdentifyLayerResult.GeoElements",
-        "MapView.IdentifyLayerAsync",
         "WmsFeature",
-        "WmsFeature.Attributes",
         "WmsLayer"
     ],
     "snippets": [

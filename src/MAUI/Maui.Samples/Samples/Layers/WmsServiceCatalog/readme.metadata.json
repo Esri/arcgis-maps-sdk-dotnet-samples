@@ -18,9 +18,9 @@
     ],
     "relevant_apis": [
         "WmsLayer(List<WmsLayerInfo>)",
-        "WmsLayerInfo",
         "WmsService",
-        "WmsServiceInfo"
+        "WmsServiceInfo",
+        "WmtsLayerInfo"
     ],
     "snippets": [
         "WmsServiceCatalog.xaml.cs",

@@ -22,13 +22,13 @@
         "GeoprocessingFeatures",
         "GeoprocessingFeatures.Features",
         "GeoprocessingJob",
-        "GeoprocessingJob.GetResultAsync",
         "GeoprocessingParameters",
         "GeoprocessingResult",
         "GeoprocessingResult.Outputs",
         "GeoprocessingTask",
         "GeoprocessingTask.CreateDefaultParametersAsync",
-        "GeoprocessingTask.CreateJob"
+        "GeoprocessingTask.CreateJob",
+        "Job&lt;T&gt;.GetResultAsync"
     ],
     "snippets": [
         "ListGeodatabaseVersions.xaml.cs",

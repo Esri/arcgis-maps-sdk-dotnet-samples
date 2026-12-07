@@ -23,8 +23,8 @@
     ],
     "relevant_apis": [
         "CoordinateFormatter",
-        "CoordinateFormatter.LatitudeLongitudeFormat",
-        "CoordinateFormatter.UtmConversionMode"
+        "CoordinateFormatter.ToLatitudeLongitude",
+        "CoordinateFormatter.ToUtm"
     ],
     "snippets": [
         "FormatCoordinates.xaml.cs",

@@ -7,6 +7,7 @@
         "UpdateBasemapForContrastAccessibility.jpg"
     ],
     "keywords": [
+        "WCAG",
         "accessibility",
         "accessible",
         "basemap",
@@ -21,12 +22,9 @@
         "living atlas",
         "readability",
         "vision",
-        "visual impairment",
-        "WCAG",
-        "Basemap",
-        "BasemapStyle",
-        "Map"
+        "visual impairment"
     ],
+    "offline_data": [],
     "redirect_from": [],
     "relevant_apis": [
         "Basemap",

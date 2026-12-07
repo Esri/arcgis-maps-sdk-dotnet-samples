@@ -24,10 +24,10 @@
     "relevant_apis": [
         "ArcGISStreamService",
         "ArcGISStreamServiceFilter",
-        "ConnectionStatus",
         "DynamicEntity",
+        "DynamicEntityDataSource.ConnectionStatus",
+        "DynamicEntityDataSource.DynamicEntityPurged",
         "DynamicEntityLayer",
-        "DynamicEntityPurgeOptions",
         "TrackDisplayProperties"
     ],
     "snippets": [

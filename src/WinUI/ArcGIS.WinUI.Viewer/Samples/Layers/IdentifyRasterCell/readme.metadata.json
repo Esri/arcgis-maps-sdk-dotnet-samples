@@ -25,10 +25,10 @@
         "/net/latest/winui/sample-code/identify-raster-cell.htm"
     ],
     "relevant_apis": [
+        "GeoElement.Attributes",
         "GeoView.IdentifyLayerAsync",
         "IdentifyLayerResult",
         "RasterCell",
-        "RasterCell.Attributes",
         "RasterLayer"
     ],
     "snippets": [

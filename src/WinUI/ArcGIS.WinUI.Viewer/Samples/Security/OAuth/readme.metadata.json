@@ -20,8 +20,8 @@
         "/net/latest/winui/sample-code/authenticate-with-oauth.htm"
     ],
     "relevant_apis": [
+        "AccessTokenCredential",
         "AuthenticationManager",
-        "OAuthTokenCredential",
         "OAuthUserConfiguration",
         "PortalItem"
     ],

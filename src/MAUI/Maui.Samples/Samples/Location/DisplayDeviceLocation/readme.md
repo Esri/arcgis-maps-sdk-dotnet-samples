@@ -22,7 +22,7 @@ Select an autopan mode, then use the button to start and stop location display.
 ## Relevant API
 
 * [LocationDisplay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.html)
-* [LocationDisplay.AutoPanMode](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.AutoPanMode.html)
+* [LocationDisplay.AutoPanMode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.LocationDisplay.AutoPanMode.html)
 * [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 * [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
 

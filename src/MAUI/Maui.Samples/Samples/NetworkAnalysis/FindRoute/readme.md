@@ -23,7 +23,7 @@ For simplicity, the sample comes loaded with a start and end stop. You can tap o
 
 ## Relevant API
 
-* [DirectionManeuver](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.DirectionManeuver.html)
+* [DirectionManeuver](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.DirectionManeuver.html)
 * [Route](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.Route.html)
 * [RouteParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteParameters.html)
 * [RouteResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.NetworkAnalysis.RouteResult.html)

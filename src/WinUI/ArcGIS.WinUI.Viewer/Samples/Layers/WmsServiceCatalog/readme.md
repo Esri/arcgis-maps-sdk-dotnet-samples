@@ -25,9 +25,9 @@ WMS services often contain many layers and sublayers. Presenting the layers and 
 ## Relevant API
 
 * [WmsLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WmsLayer.html)
-* [WmsLayerInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsLayerInfo.html)
-* [WmsService](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsService.html)
-* [WmsServiceInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsServiceInfo.html)
+* [WmsLayerInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsLayerInfo.html)
+* [WmsService](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsService.html)
+* [WmsServiceInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.WmsServiceInfo.html)
 
 ## About the data
 

@@ -25,7 +25,7 @@ Use the slider to update terrain exaggeration.
 * [Scene](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.html)
 * [Scene.BaseSurface](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.BaseSurface.html)
 * [Surface](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.html)
-* [Surface.ElevationExaggeration](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.ElevationExaggeration.html)
+* [Surface.ElevationExaggeration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.ElevationExaggeration.html)
 
 ## Tags
 

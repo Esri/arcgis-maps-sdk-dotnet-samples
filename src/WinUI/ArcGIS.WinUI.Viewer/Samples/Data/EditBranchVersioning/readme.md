@@ -36,11 +36,11 @@ Click the button in the top left corner to switch back and forth between the ver
 * [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 * [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)
 * [ServiceGeodatabase.ApplyEditsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.ApplyEditsAsync.html#Esri_ArcGISRuntime_Data_ServiceGeodatabase_ApplyEditsAsync)
-* [ServiceGeodatabase.CreateVersionAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.CreateVersionAsync.html)
+* [ServiceGeodatabase.CreateVersionAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.CreateVersionAsync.html)
 * [ServiceGeodatabase.SwitchVersionAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.SwitchVersionAsync.html)
-* [ServiceVersionInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.ServiceVersionInfo.html)
-* [ServiceVersionParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.ServiceVersionParameters.html)
-* [VersionAccess](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.VersionAccess.html)
+* [ServiceVersionInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.ServiceVersionInfo.html)
+* [ServiceVersionParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.ServiceVersionParameters.html)
+* [VersionAccess](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcGISServices.VersionAccess.html)
 
 ## About the data
 

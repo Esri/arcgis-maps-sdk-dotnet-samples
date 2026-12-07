@@ -26,9 +26,9 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 ## Relevant API
 
 * [ImageServiceRaster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ImageServiceRaster.html)
-* [MosaicMethod](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicMethod.html)
-* [MosaicOperation](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicOperation.html)
-* [MosaicRule](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicRule.html)
+* [MosaicMethod](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicMethod.html)
+* [MosaicOperation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicOperation.html)
+* [MosaicRule](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MosaicRule.html)
 
 ## About the data
 

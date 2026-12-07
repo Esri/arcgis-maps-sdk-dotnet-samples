@@ -36,7 +36,7 @@ The sample loads at the full extent of the raster dataset. Click the "Draw Polyl
 
 ## Relevant API
 
-* [GeoprocessingFeatures](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.html)
+* [GeoprocessingFeatures](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.html)
 * [GeoprocessingJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingJob.html)
 * [GeoprocessingParameter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameter.html)
 * [GeoprocessingParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameters.html)
@@ -46,7 +46,7 @@ The sample loads at the full extent of the raster dataset. Click the "Draw Polyl
 * [LocalServer](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServer.html)
 * [LocalServerStatus](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServerStatus.html)
 * [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
-* [RasterFunction](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterFunction.html)
+* [RasterFunction](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterFunction.html)
 
 ## About the data
 

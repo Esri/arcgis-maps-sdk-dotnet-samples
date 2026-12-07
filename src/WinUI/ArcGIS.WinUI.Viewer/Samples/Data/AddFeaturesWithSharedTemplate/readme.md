@@ -23,7 +23,7 @@ Hover over a shared template to view its description. Select a template and clic
 
 ## Relevant API
 
-* [GeometryConstructionTool](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeometryConstructionTool.html)
+* [GeometryConstructionTool](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeometryConstructionTool.html)
 * [GeometryEditor](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Editing.GeometryEditor.html)
 * [ISharedTemplateSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ISharedTemplateSource.html)
 * [ServiceGeodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceGeodatabase.html)

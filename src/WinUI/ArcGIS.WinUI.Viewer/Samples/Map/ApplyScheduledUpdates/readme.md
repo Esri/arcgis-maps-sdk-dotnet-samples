@@ -28,11 +28,11 @@ Start the app. It will display an offline map, check for available updates, and 
 ## Relevant API
 
 * [MobileMapPackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileMapPackage.html)
-* [OfflineMapSyncJob](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncJob.html)
-* [OfflineMapSyncParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncParameters.html)
-* [OfflineMapSyncResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncResult.html)
+* [OfflineMapSyncJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncJob.html)
+* [OfflineMapSyncParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncParameters.html)
+* [OfflineMapSyncResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncResult.html)
 * [OfflineMapSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapSyncTask.html)
-* [OfflineMapUpdatesInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapUpdatesInfo.html)
+* [OfflineMapUpdatesInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapUpdatesInfo.html)
 
 ## Offline data
 

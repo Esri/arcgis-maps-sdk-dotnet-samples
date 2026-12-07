@@ -23,11 +23,11 @@ Select a symbol and a color from each of the category lists to create an emoji. 
 ## Relevant API
 
 * [MultilayerPointSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.MultilayerPointSymbol.html)
-* [Symbol.CreateSwatchAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.Symbol.CreateSwatchAsync.html)
+* [Symbol.CreateSwatchAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.Symbol.CreateSwatchAsync.html)
 * [SymbolLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolLayer.html)
 * [SymbolStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyle.html)
-* [SymbolStyle.GetSymbolAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyle.GetSymbolAsync.html)
-* [SymbolStyleSearchParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyleSearchParameters.html)
+* [SymbolStyle.GetSymbolAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyle.GetSymbolAsync.html)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyleSearchParameters.html)
 
 ## Offline data
 

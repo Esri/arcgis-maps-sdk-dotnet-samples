@@ -20,7 +20,7 @@ Click/tap on the map to add points. Tap the "Create Buffer(s)" button to draw bu
 ## Relevant API
 
 * [Geometry](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Geometry.html)
-* [GeometryEngine.Buffer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Buffer.html)
+* [GeometryEngine.Buffer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Buffer.html)
 * [SpatialReference](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.SpatialReference.html)
 
 ## Additional information

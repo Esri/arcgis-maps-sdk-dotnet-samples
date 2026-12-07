@@ -22,13 +22,13 @@ The shapefile's metadata will be displayed when you open the sample.
 ## Relevant API
 
 * [ShapefileFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileFeatureTable.html)
-* [ShapefileFeatureTable.Info](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileFeatureTable.Info.html)
-* [ShapefileFeatureTable.OpenAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileFeatureTable.OpenAsync.html)
-* [ShapefileInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.html)
-* [ShapefileInfo.Credits](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Credits.html)
-* [ShapefileInfo.Summary](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Summary.html)
-* [ShapefileInfo.Tags](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Tags.html)
-* [ShapefileInfo.Thumbnail](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Thumbnail.html)
+* [ShapefileFeatureTable.Info](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileFeatureTable.Info.html)
+* [ShapefileFeatureTable.OpenAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileFeatureTable.OpenAsync.html)
+* [ShapefileInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.html)
+* [ShapefileInfo.Credits](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Credits.html)
+* [ShapefileInfo.Summary](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Summary.html)
+* [ShapefileInfo.Tags](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Tags.html)
+* [ShapefileInfo.Thumbnail](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ShapefileInfo.Thumbnail.html)
 
 ## Offline data
 

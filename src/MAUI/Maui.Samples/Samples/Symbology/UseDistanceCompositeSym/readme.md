@@ -22,9 +22,9 @@ The sample starts looking at a plane. Zoom out from the plane to see it turn int
 
 ## Relevant API
 
-* [DistanceCompositeSceneSymbol](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceCompositeSceneSymbol.html)
-* [DistanceCompositeSceneSymbol.Ranges](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceCompositeSceneSymbol.Ranges.html)
-* [DistanceSymbolRange](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceSymbolRange.html)
+* [DistanceCompositeSceneSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceCompositeSceneSymbol.html)
+* [DistanceCompositeSceneSymbol.Ranges](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceCompositeSceneSymbol.Ranges.html)
+* [DistanceSymbolRange](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DistanceSymbolRange.html)
 
 ## Tags
 

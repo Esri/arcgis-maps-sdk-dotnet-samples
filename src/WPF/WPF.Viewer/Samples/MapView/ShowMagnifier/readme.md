@@ -21,7 +21,7 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 
 * [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 * [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
-* [MapViewInteractionOptions.IsMagnifierEnabled](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.MapViewInteractionOptions.IsMagnifierEnabled.html)
+* [MapViewInteractionOptions.IsMagnifierEnabled](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.MapViewInteractionOptions.IsMagnifierEnabled.html)
 
 ## Additional information
 

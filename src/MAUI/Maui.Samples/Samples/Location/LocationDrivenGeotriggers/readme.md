@@ -27,7 +27,7 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 * [ArcadeExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcadeExpression.html)
 * [FeatureFenceParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FeatureFenceParameters.html)
 * [FenceGeotrigger](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceGeotrigger.html)
-* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceGeotriggerNotificationInfo.html)
+* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceGeotriggerNotificationInfo.html)
 * [FenceRuleType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.FenceRuleType.html)
 * [GeoElement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.html)
 * [Geotrigger](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geotriggers.Geotrigger.html)

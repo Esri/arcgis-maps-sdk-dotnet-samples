@@ -22,8 +22,8 @@ Run the sample and view the data loaded from the the WFS feature table.
 
 * [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
 * [WfsFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.html)
-* [WfsFeatureTable.AxisOrder](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.AxisOrder.html)
-* [WfsFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.PopulateFromServiceAsync.html)
+* [WfsFeatureTable.AxisOrder](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.AxisOrder.html)
+* [WfsFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.WfsFeatureTable.PopulateFromServiceAsync.html)
 
 ## About the data
 

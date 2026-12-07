@@ -24,13 +24,13 @@ This sample is graphics intensive and includes audio. Performance may be poor on
 ## Relevant API
 
 * [KmlTour](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTour.html)
-* [KmlNode.PropertyChanged](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.PropertyChanged.html)
-* [KmlTour.TourStatus](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTour.TourStatus.html)
+* [KmlNode.PropertyChanged](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlNode.PropertyChanged.html)
+* [KmlTour.TourStatus](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTour.TourStatus.html)
 * [KmlTourController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.html)
-* [KmlTourController.Pause](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Pause.html)
-* [KmlTourController.Play](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Play.html)
-* [KmlTourController.Reset](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Reset.html)
-* [KmlTourController.Tour](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Tour.html)
+* [KmlTourController.Pause](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Pause.html)
+* [KmlTourController.Play](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Play.html)
+* [KmlTourController.Reset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Reset.html)
+* [KmlTourController.Tour](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlTourController.Tour.html)
 
 ## Offline data
 

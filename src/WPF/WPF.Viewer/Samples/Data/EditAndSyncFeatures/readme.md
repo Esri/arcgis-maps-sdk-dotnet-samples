@@ -31,8 +31,8 @@ Pan and zoom to position the red rectangle around the area you want to take offl
 * [GenerateGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseParameters.html)
 * [GeodatabaseSyncTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GeodatabaseSyncTask.html)
 * [SyncGeodatabaseJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncGeodatabaseJob.html)
-* [SyncGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncGeodatabaseParameters.html)
-* [SyncLayerOption](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncLayerOption.html)
+* [SyncGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncGeodatabaseParameters.html)
+* [SyncLayerOption](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.SyncLayerOption.html)
 
 ## Offline data
 

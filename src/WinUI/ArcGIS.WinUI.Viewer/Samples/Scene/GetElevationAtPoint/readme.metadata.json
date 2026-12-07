@@ -18,8 +18,8 @@
     "relevant_apis": [
         "ArcGISTiledElevationSource",
         "BaseSurface",
-        "ElevationSourceCollection",
-        "SceneView"
+        "SceneView",
+        "Surface.ElevationSources"
     ],
     "snippets": [
         "GetElevationAtPoint.xaml.cs",

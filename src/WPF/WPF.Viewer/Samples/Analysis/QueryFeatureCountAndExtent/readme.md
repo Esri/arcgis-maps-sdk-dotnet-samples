@@ -22,7 +22,7 @@ Querying by state abbreviation:
 
 Counting features in the current extent:
 
-1. The current visible extent is obtained from a call to `MapView.GetCurrentViewpoint(ViewpointType)`.
+1. The current visible extent is obtained from a call to `MapView.GetCurrentViewpoint`.
 2. A `QueryParameters` object is created with the visible extent and a defined `SpatialRelationship` (in this case 'intersects').
 3. The count of matching features is obtained from a call to `FeatureTable.QueryFeatureCountAsync`.
 

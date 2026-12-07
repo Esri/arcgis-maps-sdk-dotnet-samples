@@ -28,7 +28,7 @@ Tap to set a destination for the vehicle (a GeoElement). The vehicle will 'drive
 * [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
 * [ExploratoryGeoElementViewshed](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryGeoElementViewshed.html)
 * [GeodeticDistanceResult](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeodeticDistanceResult.html)
-* [GeometryEngine.DistanceGeodetic (used to animate the vehicle)](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.DistanceGeodetic.html)
+* [GeometryEngine.DistanceGeodetic](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.DistanceGeodetic.html)
 * [ModelSceneSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.ModelSceneSymbol.html)
 * [OrbitGeoElementCameraController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.OrbitGeoElementCameraController.html)
 

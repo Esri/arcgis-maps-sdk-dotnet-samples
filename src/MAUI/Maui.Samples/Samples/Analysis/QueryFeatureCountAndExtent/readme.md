@@ -22,7 +22,7 @@ Querying by state abbreviation:
 
 Counting features in the current extent:
 
-1. The current visible extent is obtained from a call to `MapView.GetCurrentViewpoint(ViewpointType)`.
+1. The current visible extent is obtained from a call to `MapView.GetCurrentViewpoint`.
 2. A `QueryParameters` object is created with the visible extent and a defined `SpatialRelationship` (in this case 'intersects').
 3. The count of matching features is obtained from a call to `FeatureTable.QueryFeatureCountAsync`.
 
@@ -30,7 +30,7 @@ Counting features in the current extent:
 
 * [FeatureTable.QueryExtentAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.QueryExtentAsync.html)
 * [FeatureTable.QueryFeatureCountAsync](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.QueryFeatureCountAsync.html)
-* [MapView.GetCurrentViewpoint(ViewpointType)](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GetCurrentViewpoint.html)
+* [MapView.GetCurrentViewpoint](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GetCurrentViewpoint.html)
 * [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
 * [QueryParameters.Geometry](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.Geometry.html)
 * [QueryParameters.SpatialRelationship](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.SpatialRelationship.html)

@@ -20,9 +20,9 @@
         "/net/latest/wpf/sample-code/authenticate-with-oauth.htm"
     ],
     "relevant_apis": [
-        "AccessTokenCredential",
         "AuthenticationManager",
         "OAuthUserConfiguration",
+        "OAuthUserCredential",
         "PortalItem"
     ],
     "snippets": [

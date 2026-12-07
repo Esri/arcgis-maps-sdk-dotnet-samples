@@ -20,9 +20,9 @@
         "/net/latest/maui/sample-code/authenticate-with-oauth.htm"
     ],
     "relevant_apis": [
-        "AccessTokenCredential",
         "AuthenticationManager",
         "OAuthUserConfiguration",
+        "OAuthUserCredential",
         "PortalItem"
     ],
     "snippets": [

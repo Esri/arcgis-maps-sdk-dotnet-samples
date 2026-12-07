@@ -28,6 +28,7 @@ Select a restaurant to show its name and WGS 84 coordinates in a callout. Select
 
 ## Relevant API
 
+* [GeoView.UseSystemTextScale](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.UseSystemTextScale.html)
 * [Control.IsTextScaleFactorEnabled](https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.control.istextscalefactorenabled?view=windows-app-sdk-2.0)
 
 ## About the data

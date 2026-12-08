@@ -23,7 +23,7 @@ The application loads a map of the Southwestern United States. Tap the "Start" o
 
 * [ImageFrame](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.ImageFrame.html)
 * [ImageOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.ImageOverlay.html)
-* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.SceneView.html)
 
 ## Offline data
 

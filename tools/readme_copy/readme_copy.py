@@ -2,6 +2,7 @@
 import sys
 import os
 import copy
+import re
 
 excluded_samples = [
     ("ChangeBasemap", "WinUI"),
@@ -11,6 +12,35 @@ excluded_samples = [
     ("UpdateLabelsAndSymbolsForAccessibility", "MAUI"),
     ("UpdateLabelsAndSymbolsForAccessibility", "WinUI")
 ]
+
+def replace_relevant_api_links(content, platform):
+    '''
+    Doc pages for GeoViews and some other apis are different between Maui, Wpf, and WinUI.
+    Platform-specific links are recognized by the /api/netwin/wpf/ url fragment and replaced
+    with the equivalent fragment for the destination platform.
+    '''
+    target_path = {
+        "WinUI": "/api/netwin/winui/",
+        "MAUI": "/api/net/Maui/"
+    }[platform]
+
+    def replace_url(match):
+        url = match.group(0).replace("/api/netwin/wpf/", target_path)
+        if platform == "MAUI":
+            url = url.replace("Esri.ArcGISRuntime.UI.Controls.", "Esri.ArcGISRuntime.Maui.")
+            url = url.replace("Esri.ArcGISRuntime.UI.RuntimeImageExtensions.", "Esri.ArcGISRuntime.Maui.RuntimeImageExtensions.")
+        return url
+
+    return re.sub(
+        r'^## Relevant API[ \t]*\r?\n.*?(?=^##[ \t]|\Z)',
+        lambda section: re.sub(
+            r'(?<=\]\()https://developers\.arcgis\.com/net/api-reference/api/netwin/wpf/[^)\s]+',
+            replace_url,
+            section.group(0),
+        ),
+        content,
+        flags=re.MULTILINE | re.DOTALL,
+    )
 
 def get_platform_samples_root(platform, sample_root):
     '''
@@ -54,6 +84,7 @@ def replace_readmes(category, formal_name, sample_root):
         # Fix the guide doc url for the platform
         platformcontent = platformcontent.replace("wpf/guide", str.lower(platform)+"/guide")
         platformcontent = platformcontent.replace("wpf/sample-code/", str.lower(platform)+"/sample-code/")
+        platformcontent = replace_relevant_api_links(platformcontent, platform)
 
         # Ensure MAUI image name is lowercase
         if platform == "MAUI":

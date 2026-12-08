@@ -52,7 +52,7 @@ If sun lighting is active, the slider under the buttons will set the hour of the
 
 ## Relevant API
 
-* [LocalSceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.LocalSceneView.html)
+* [LocalSceneView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.LocalSceneView.html)
 * [Scene](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.html)
 * [SceneEnvironment](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.SceneEnvironment.html)
 * [SceneLighting](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.SceneLighting.html)

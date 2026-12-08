@@ -22,7 +22,7 @@ Use the slider to rotate the map.
 
 * [Compass](https://github.com/Esri/arcgis-maps-sdk-dotnet-toolkit/blob/main/docs/compass.md)
 * [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
-* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.MapView.html)
 
 ## Tags
 

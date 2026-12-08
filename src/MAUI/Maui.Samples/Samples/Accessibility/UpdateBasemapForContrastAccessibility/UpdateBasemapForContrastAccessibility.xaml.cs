@@ -32,7 +32,7 @@ namespace ArcGIS.Samples.UpdateBasemapForContrastAccessibility
         name: "Update basemap for contrast accessibility",
         category: "Accessibility",
         description: "Display a map view that updates between authored light, dark, and high-contrast basemaps.",
-        instructions: "When the sample is launched, it displays the chosen contrast basemap. When automatic mode is selected, changing the device theme between light and dark, or turning high contrast on and off, will result in the appropriate basemap being loaded to match settings. Toggle the device settings to see the different basemaps.",
+        instructions: "In automatic mode, change the device theme or toggle the OS high-contrast setting (Windows high contrast, iOS Increase Contrast, Android high contrast) to see the basemap update. Switch to manual mode to pick a basemap directly. Toggle the reference layers switch to show or hide labels and boundaries.",
         tags: new[] { "WCAG", "accessibility", "accessible", "basemap", "colorblind", "contrast", "dark", "enhanced", "high", "inclusive", "legibility", "light", "living atlas", "readability", "vision", "visual impairment" })]
     public partial class UpdateBasemapForContrastAccessibility
     {

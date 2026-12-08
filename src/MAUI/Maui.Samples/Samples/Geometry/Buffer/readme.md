@@ -24,7 +24,7 @@ Creating buffers is a core concept in GIS proximity analysis that allows you to 
 
 ## Relevant API
 
-* GeometryEngine.Buffer
+* [GeometryEngine.Buffer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Buffer.html)
 * GeometryEngine.BufferGeodetic
 * GraphicsOverlay
 

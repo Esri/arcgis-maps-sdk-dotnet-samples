@@ -30,7 +30,7 @@ Counting features in the current extent:
 
 * [FeatureTable.QueryExtentAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.QueryExtentAsync.html)
 * [FeatureTable.QueryFeatureCountAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.QueryFeatureCountAsync.html)
-* [MapView.GetCurrentViewpoint](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GetCurrentViewpoint.html)
+* [GeoView.GetCurrentViewpoint](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.GetCurrentViewpoint.html)
 * [QueryParameters.Geometry](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.Geometry.html)
 * [QueryParameters.SpatialRelationship](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.SpatialRelationship.html)
 * [QueryParameters.WhereClause](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.WhereClause.html)

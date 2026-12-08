@@ -16,11 +16,7 @@
     "redirect_from": [
         "/net/latest/maui/sample-code/buffer-list.htm"
     ],
-    "relevant_apis": [
-        "<a href='https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Geometry.html'>Geometry</a>",
-        "[GeometryEngine.Buffer](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Buffer.html)",
-        "https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.SpatialReference.html"
-    ],
+    "relevant_apis": [],
     "snippets": [
         "BufferList.xaml.cs",
         "BufferList.xaml"

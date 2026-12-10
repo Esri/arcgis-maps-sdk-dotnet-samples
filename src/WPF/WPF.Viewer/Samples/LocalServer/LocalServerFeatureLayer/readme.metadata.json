@@ -24,7 +24,7 @@
         "LocalFeatureService",
         "LocalServer",
         "LocalServerStatus",
-        "StatusChangedEvent"
+        "StatusChangedEventArgs"
     ],
     "snippets": [
         "LocalServerFeatureLayer.xaml.cs",

@@ -22,7 +22,7 @@
         "/net/latest/wpf/sample-code/perform-valve-isolation-trace.htm"
     ],
     "relevant_apis": [
-        "FractionAlong",
+        "GeometryEngine.FractionAlong",
         "ServiceGeodatabase",
         "UtilityCategory",
         "UtilityCategoryComparison",

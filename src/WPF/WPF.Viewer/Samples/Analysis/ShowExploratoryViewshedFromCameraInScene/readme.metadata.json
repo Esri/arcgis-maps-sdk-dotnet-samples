@@ -19,11 +19,11 @@
     ],
     "relevant_apis": [
         "AnalysisOverlay",
-        "ArcGISScene",
         "ArcGISTiledElevationSource",
         "Camera",
         "ExploratoryLocationViewshed",
         "IntegratedMeshLayer",
+        "Scene",
         "SceneView"
     ],
     "snippets": [

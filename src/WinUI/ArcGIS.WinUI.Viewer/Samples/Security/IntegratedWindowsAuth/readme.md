@@ -22,8 +22,8 @@ Your organization might use Integrated Windows Authentication (IWA) to secure Ar
 
 ## Relevant API
 
-* ArcGISNetworkCredential
-* ArcGISPortal
+* [ArcGISNetworkCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.ArcGISNetworkCredential.html)
+* [ArcGISPortal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
 
 ## About the data
 

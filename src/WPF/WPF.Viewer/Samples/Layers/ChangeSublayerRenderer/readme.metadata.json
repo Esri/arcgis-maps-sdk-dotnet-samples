@@ -23,7 +23,7 @@
         "ArcGISMapImageLayer",
         "ArcGISMapImageSubLayer",
         "ClassBreaksRenderer",
-        "ClassBreaksRenderer.ClassBreak"
+        "ClassBreaksRenderer.ClassBreaks"
     ],
     "snippets": [
         "ChangeSublayerRenderer.xaml.cs",

@@ -23,12 +23,12 @@ Using the `UniqueValueRenderer`, separate symbols can be used to display feature
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleFillSymbol.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleLineSymbol.html)
+* [UniqueValue](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.UniqueValue.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.UniqueValueRenderer.html)
 
 ## About the data
 
@@ -36,4 +36,4 @@ The map shows U.S. states symbolized by subregion. Symbols are defined for *Paci
 
 ## Tags
 
-draw, renderer, symbol, symbology, values 
+draw, renderer, symbol, symbology, values

@@ -16,7 +16,7 @@ namespace ArcGIS.Samples.ToggleBetweenFeatureRequestModes
         name: "Toggle between feature request modes",
         category: "Data",
         description: "Use different feature request modes to populate the map from a service feature table.",
-        instructions: "Run the sample and use the radio buttons to change what feature request modes you want to use (the default value is  **on interaction cache**). After you selected which feature request mode to use, tap the `Populate` button to apply the feature request mode. ",
+        instructions: "Run the sample and use the radio buttons to change what feature request modes you want to use (the default value is  **on interaction cache**). After you selected which feature request mode to use, tap the `Populate` button to apply the feature request mode.",
         tags: new[] { "cache", "feature request mode", "performance" })]
     public partial class ToggleBetweenFeatureRequestModes : ContentPage
     {

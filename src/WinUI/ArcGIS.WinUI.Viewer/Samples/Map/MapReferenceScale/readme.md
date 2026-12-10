@@ -21,8 +21,8 @@ Use the control at the top to set the map's reference scale (1:500,000 1:250,000
 
 ## Relevant API
 
-* FeatureLayer
-* Map
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
 
 ## Additional information
 

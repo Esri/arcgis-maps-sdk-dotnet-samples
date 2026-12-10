@@ -19,7 +19,7 @@
     "relevant_apis": [
         "WmsLayer",
         "WmsSublayer",
-        "WmsSublayerInfo"
+        "WmsSublayer.SublayerInfo"
     ],
     "snippets": [
         "StyleWmsLayer.xaml.cs",

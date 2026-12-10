@@ -20,12 +20,12 @@ Pan and zoom freely to see the different types of geometries placed onto the map
 
 ## Relevant API
 
-* Envelope
-* Multipoint
-* Point
-* PointCollection
-* Polygon
-* Polyline
+* [Envelope](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Envelope.html)
+* [Multipoint](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Multipoint.html)
+* [Point](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.MapPoint.html)
+* [PointCollection](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.PointCollection.html)
+* [Polygon](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Polygon.html)
+* [Polyline](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Polyline.html)
 
 ## Additional information
 

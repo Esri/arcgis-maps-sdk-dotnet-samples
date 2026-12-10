@@ -20,10 +20,10 @@ Tap anywhere on the surface to get the elevation at that point. Elevation is rep
 
 ## Relevant API
 
-* ArcGISTiledElevationSource
-* BaseSurface
-* ElevationSourcesList
-* SceneView
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISTiledElevationSource.html)
+* [BaseSurface](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.BaseSurface.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
+* [Surface.ElevationSources](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Surface.ElevationSources.html)
 
 ## Additional information
 

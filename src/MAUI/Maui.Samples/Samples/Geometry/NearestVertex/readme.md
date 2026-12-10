@@ -22,8 +22,8 @@ Tap anywhere on the map. An orange cross will show at that location. A blue circ
 
 ## Relevant API
 
-* GeometryEngine
-* ProximityResult
+* [GeometryEngine](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.html)
+* [ProximityResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.ProximityResult.html)
 
 ## Additional information
 

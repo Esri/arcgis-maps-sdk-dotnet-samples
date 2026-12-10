@@ -38,15 +38,15 @@ Contour Line Controls (Top Left):
 
 ## Relevant API
 
-* GeoprocessingDouble
-* GeoprocessingJob
-* GeoprocessingParameter
-* GeoprocessingParameters
-* GeoprocessingTask
-* LocalGeoprocessingService
-* LocalGeoprocessingService.ServiceType
-* LocalServer
-* LocalServerStatus
+* [GeoprocessingDouble](https://developers.arcgis.com/net/api-reference/api/net/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingDouble.html)
+* [GeoprocessingJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingJob.html)
+* [GeoprocessingParameter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameter.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameters.html)
+* [GeoprocessingTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingTask.html)
+* [LocalGeoprocessingService.ServiceType](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalGeoprocessingService.ServiceType.html)
+* [LocalGeoprocessingService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalGeoprocessingService.html)
+* [LocalServer](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServer.html)
+* [LocalServerStatus](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServerStatus.html)
 
 ## Offline data
 

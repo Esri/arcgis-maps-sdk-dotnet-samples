@@ -20,8 +20,8 @@ When you run the sample, the app will load a map that contains a layer from a se
 
 ## Relevant API
 
-* AuthenticationManager
-* TokenCredential
+* [AuthenticationManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.html)
+* [TokenCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AccessTokenCredential.html)
 
 ## Additional information
 

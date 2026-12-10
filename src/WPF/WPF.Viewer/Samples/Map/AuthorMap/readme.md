@@ -20,17 +20,17 @@ Maps can be created programmatically in code and then serialized and saved as an
 
 1. A `Map` is created with a `Basemap` and a few operational layers.
 2. A `Portal` object is created and loaded. This will issue an authentication challenge, prompting the user to provide credentials.
-3. Once the user is authenticated, `map.SaveAsAsync` is called and a new `Map` is saved with the specified title, tags, and folder.
+3. Once the user is authenticated, `Map.SaveAsAsync` is called and a new `Map` is saved with the specified title, tags, and folder.
 
 ## Relevant API
 
-* AuthenticationManager
-* ChallengeHandler
-* GenerateCredentialAsync
-* IOAuthAuthorizeHandler
-* Map
-* Map.SaveAsAsync
-* Portal
+* [AuthenticationManager.OAuthHandler](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.OAuthHandler.html)
+* [AuthenticationManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.html)
+* [IOAuthHandler](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.IOAuthHandler.html)
+* [Map.SaveAsAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.SaveAsAsync.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [OAuthUserCredential.CreateAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserCredential.CreateAsync.html)
+* [Portal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
 
 ## Tags
 

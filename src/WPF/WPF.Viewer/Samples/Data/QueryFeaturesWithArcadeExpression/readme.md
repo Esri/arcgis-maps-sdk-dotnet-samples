@@ -40,12 +40,12 @@ Click on any neighborhood to see the number of crimes in the last 60 days in a c
 
 ## Relevant API
 
-* ArcadeEvaluationResult
-* ArcadeEvaluator
-* ArcadeExpression
-* ArcadeProfile
-* Portal
-* PortalItem
+* [ArcadeEvaluationResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Arcade.ArcadeEvaluationResult.html)
+* [ArcadeEvaluator](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Arcade.ArcadeEvaluator.html)
+* [ArcadeExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.ArcadeExpression.html)
+* [ArcadeProfile](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Arcade.ArcadeProfile.html)
+* [Portal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
+* [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## About the data
 

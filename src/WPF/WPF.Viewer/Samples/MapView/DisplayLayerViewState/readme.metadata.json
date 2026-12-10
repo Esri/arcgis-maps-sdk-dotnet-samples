@@ -19,7 +19,7 @@
         "/net/latest/wpf/sample-code/display-layer-view-state.htm"
     ],
     "relevant_apis": [
-        "LayerViewStateChanged",
+        "GeoView.LayerViewStateChanged",
         "LayerViewStateChangedEventArgs",
         "Map",
         "MapView"

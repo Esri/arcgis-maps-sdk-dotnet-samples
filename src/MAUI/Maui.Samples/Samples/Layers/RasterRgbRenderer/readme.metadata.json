@@ -27,11 +27,11 @@
         "/net/latest/maui/sample-code/rgb-renderer.htm"
     ],
     "relevant_apis": [
+        "BaseStretchRenderer.StretchParameters",
         "Basemap",
         "RGBRenderer",
         "Raster",
-        "RasterLayer",
-        "StretchParameters"
+        "RasterLayer"
     ],
     "snippets": [
         "RasterRgbRenderer.xaml.cs",

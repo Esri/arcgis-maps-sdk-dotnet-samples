@@ -23,16 +23,16 @@ When the sample loads, a list of geodatabase versions and their properties will 
 
 ## Relevant API
 
-* GeoprocessingFeatures
-* GeoprocessingFeatures.Features
-* GeoprocessingJob
-* GeoprocessingJob.GetResultAsync
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingResult.Outputs
-* GeoprocessingTask
-* GeoprocessingTask.CreateDefaultParametersAsync
-* GeoprocessingTask.CreateJob
+* [GeoprocessingFeatures.Features](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.Features.html)
+* [GeoprocessingFeatures](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingFeatures.html)
+* [GeoprocessingJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingJob.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingParameters.html)
+* [GeoprocessingResult.Outputs](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingResult.Outputs.html)
+* [GeoprocessingResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingResult.html)
+* [GeoprocessingTask.CreateDefaultParametersAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingTask.CreateDefaultParametersAsync.html)
+* [GeoprocessingTask.CreateJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingTask.CreateJob.html)
+* [GeoprocessingTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geoprocessing.GeoprocessingTask.html)
+* [Job&lt;T&gt;.GetResultAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Job-1.GetResultAsync.html)
 
 ## About the data
 

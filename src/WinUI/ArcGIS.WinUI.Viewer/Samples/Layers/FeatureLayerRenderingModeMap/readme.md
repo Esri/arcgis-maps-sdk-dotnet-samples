@@ -24,10 +24,10 @@ Click the button to trigger the same zoom animation on both static and dynamic m
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureLayer.RenderingMode
-* Map
-* MapView
+* [FeatureLayer.RenderingMode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.RenderingMode.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.MapView.html)
 
 ## Tags
 

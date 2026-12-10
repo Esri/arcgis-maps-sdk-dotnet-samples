@@ -28,14 +28,14 @@ Then configure the parameters and click 'Update renderer'.
 
 ## Relevant API
 
-* ColorRamp
-* MinMaxStretchParameters
-* PercentClipStretchParameters
-* Raster
-* RasterLayer
-* StandardDeviationStretchParameters
-* StretchParameters
-* StretchRenderer
+* [BaseStretchRenderer.StretchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.BaseStretchRenderer.StretchParameters.html)
+* [ColorRamp](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.ColorRamp.html)
+* [MinMaxStretchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.MinMaxStretchParameters.html)
+* [PercentClipStretchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.PercentClipStretchParameters.html)
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
+* [StandardDeviationStretchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.StandardDeviationStretchParameters.html)
+* [StretchRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.StretchRenderer.html)
 
 ## Offline data
 

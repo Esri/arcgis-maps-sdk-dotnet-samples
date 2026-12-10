@@ -25,7 +25,7 @@ namespace ArcGIS.WinUI.Samples.UpdateBasemapForContrastAccessibility
         category: "Accessibility",
         description: "Display a map view that updates between authored light, dark, and high-contrast basemaps.",
         instructions: "In automatic mode, change the Windows app theme or toggle high contrast to see the basemap update. Switch to manual mode to pick a basemap directly. Toggle the reference layers switch to show or hide labels and boundaries.",
-        tags: new[] { "accessibility", "accessible", "basemap", "colorblind", "contrast", "dark", "enhanced", "high", "inclusive", "legibility", "light", "living atlas", "readability", "vision", "visual impairment", "WCAG" })]
+        tags: new[] { "WCAG", "accessibility", "accessible", "basemap", "colorblind", "contrast", "dark", "enhanced", "high", "inclusive", "legibility", "light", "living atlas", "readability", "vision", "visual impairment" })]
     public partial class UpdateBasemapForContrastAccessibility
     {
         // Portal item ID for the authored high-contrast light web map.

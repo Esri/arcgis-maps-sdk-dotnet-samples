@@ -22,11 +22,11 @@ When the app starts, you will be prompted to sign in using a free ArcGIS Online 
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
-* Portal
+* [GenerateOfflineMapJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapJob.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapResult.html)
+* [OfflineMapTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapTask.html)
+* [Portal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
 
 ## About the data
 

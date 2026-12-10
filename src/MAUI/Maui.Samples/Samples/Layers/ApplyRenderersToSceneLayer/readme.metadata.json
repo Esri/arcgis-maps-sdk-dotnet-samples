@@ -17,10 +17,10 @@
     "offline_data": [],
     "redirect_from": [],
     "relevant_apis": [
-        "ArcGISScene",
         "ArcGISSceneLayer",
         "ClassBreaksRenderer",
         "MultilayerMeshSymbol",
+        "Scene",
         "SceneView",
         "SimpleRenderer",
         "SymbolLayerEdges3D",

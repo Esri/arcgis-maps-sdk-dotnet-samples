@@ -20,9 +20,9 @@ Click on the map to see a callout with the clicked location's coordinate formatt
 
 ## Relevant API
 
-* CoordinateFormatter
-* CoordinateFormatter.LatitudeLongitudeFormat
-* CoordinateFormatter.UtmConversionMode
+* [CoordinateFormatter.ToLatitudeLongitude](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.CoordinateFormatter.ToLatitudeLongitude.html)
+* [CoordinateFormatter.ToUtm](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.CoordinateFormatter.ToUtm.html)
+* [CoordinateFormatter](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.CoordinateFormatter.html)
 
 ## Tags
 

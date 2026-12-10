@@ -20,7 +20,7 @@
     ],
     "relevant_apis": [
         "MultilayerPointSymbol",
-        "MultilayerSymbol.CreateSwatchAsync",
+        "Symbol.CreateSwatchAsync",
         "SymbolLayer",
         "SymbolStyle",
         "SymbolStyle.GetSymbolAsync",

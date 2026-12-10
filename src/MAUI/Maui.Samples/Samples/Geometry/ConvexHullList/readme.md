@@ -21,9 +21,9 @@ Tap the 'Create Convex Hull' button to create convex hull(s) from the polygon gr
 
 ## Relevant API
 
-* GeometryEngine.ConvexHull
-* Graphic.ZIndex
-* GraphicsOverlay
+* [GeometryEngine.ConvexHull](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.ConvexHull.html)
+* [Graphic.ZIndex](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.Graphic.ZIndex.html)
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
 
 ## Tags
 

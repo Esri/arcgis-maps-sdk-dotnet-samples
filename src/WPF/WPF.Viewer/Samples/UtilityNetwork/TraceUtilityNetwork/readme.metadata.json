@@ -23,7 +23,7 @@
         "/net/latest/wpf/sample-code/trace-utility-network.htm"
     ],
     "relevant_apis": [
-        "FractionAlong",
+        "GeometryEngine.FractionAlong",
         "ServiceGeodatabase",
         "UtilityAssetType",
         "UtilityDomainNetwork",

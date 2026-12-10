@@ -20,8 +20,8 @@ When loaded, the sample will display a scene with an `Ogc3DTilesLayer`. Pan arou
 
 ## Relevant API
 
-* Ogc3DTilesLayer
-* SceneView
+* [Ogc3DTilesLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Ogc3DTilesLayer.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 
 ## About the data
 

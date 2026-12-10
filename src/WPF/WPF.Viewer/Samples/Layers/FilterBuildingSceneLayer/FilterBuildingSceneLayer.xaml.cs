@@ -23,7 +23,7 @@ namespace ArcGIS.WPF.Samples.FilterBuildingSceneLayer
         name: "Filter building scene layer",
         category: "Layers",
         description: "Explore details of a building scene by using filters and sublayer visibility.",
-        instructions: "In the filter controls, select floor and category options to filter what parts of the Building Scene Layer are displayed in the scene. Click on any of the building features to identify them.",
+        instructions: "Once the scene is loaded, click the \"Building Filter Settings\" button to view the filtering options.",
         tags: new[] { "3D", "building scene layer", "layers" })]
     public partial class FilterBuildingSceneLayer
     {

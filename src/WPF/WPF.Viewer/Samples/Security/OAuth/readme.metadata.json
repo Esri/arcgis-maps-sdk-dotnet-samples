@@ -21,8 +21,8 @@
     ],
     "relevant_apis": [
         "AuthenticationManager",
-        "OAuthTokenCredential",
         "OAuthUserConfiguration",
+        "OAuthUserCredential",
         "PortalItem"
     ],
     "snippets": [

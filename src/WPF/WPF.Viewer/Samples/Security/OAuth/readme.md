@@ -16,15 +16,15 @@ When you run the sample, the app will load a web map which contains premium cont
 
 1. Create a `OAuthUserConfiguration` specifying the portal URL, app id, and redirect URL.
 2. Set the `AuthenticationManager`'s `OAuthUserConfigurations` with the new `OAuthUserConfiguration`.
-3. Set the `AuthenticationManager`'s `OAuthAuthorizeHandler` to an instance of a class which implements `IOAuthAuthorizationHandler`.
+3. Set the `AuthenticationManager`'s `OAuthHandler` to an instance of a class which implements `IOAuthHandler`.
 4. Load a map with premium content requiring authentication to automatically invoke the authentication handler.
 
 ## Relevant API
 
-* AuthenticationManager
-* OAuthTokenCredential
-* OAuthUserConfiguration
-* PortalItem
+* [AuthenticationManager](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.AuthenticationManager.html)
+* [OAuthUserConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserConfiguration.html)
+* [OAuthUserCredential](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Security.OAuthUserCredential.html)
+* [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## Additional information
 

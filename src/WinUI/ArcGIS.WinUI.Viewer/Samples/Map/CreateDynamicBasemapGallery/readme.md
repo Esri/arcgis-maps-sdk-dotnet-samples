@@ -25,12 +25,12 @@ When launched, this sample displays a map containing a button that, when pressed
 
 ## Relevant API
 
-* BasemapStyleInfo
-* BasemapStyleLanguageInfo
-* BasemapStyleParameters
-* BasemapStylesService
-* BasemapStylesServiceInfo
-* Worldview
+* [BasemapStyleInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyleInfo.html)
+* [BasemapStyleLanguageInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyleLanguageInfo.html)
+* [BasemapStyleParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyleParameters.html)
+* [BasemapStylesService](https://developers.arcgis.com/net/api-reference/)
+* [BasemapStylesServiceInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStylesServiceInfo.html)
+* [Worldview](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyleParameters.Worldview.html)
 
 ## Additional information
 

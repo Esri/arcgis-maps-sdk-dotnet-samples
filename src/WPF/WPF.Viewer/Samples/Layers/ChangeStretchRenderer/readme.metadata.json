@@ -27,13 +27,13 @@
         "/net/latest/wpf/sample-code/stretch-renderer.htm"
     ],
     "relevant_apis": [
+        "BaseStretchRenderer.StretchParameters",
         "ColorRamp",
         "MinMaxStretchParameters",
         "PercentClipStretchParameters",
         "Raster",
         "RasterLayer",
         "StandardDeviationStretchParameters",
-        "StretchParameters",
         "StretchRenderer"
     ],
     "snippets": [

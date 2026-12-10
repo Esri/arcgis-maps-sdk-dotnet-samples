@@ -18,7 +18,8 @@
     "offline_data": [],
     "redirect_from": [],
     "relevant_apis": [
-        "Control.IsTextScaleFactorEnabled"
+        "Control.IsTextScaleFactorEnabled",
+        "GeoView.UseSystemTextScale"
     ],
     "snippets": [
         "UpdateLabelsAndSymbolsForAccessibility.xaml.cs",

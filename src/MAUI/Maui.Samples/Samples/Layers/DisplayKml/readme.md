@@ -21,8 +21,8 @@ Use the UI to select a source. A KML file from that source will be loaded and di
 
 ## Relevant API
 
-* KmlDataset
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.KmlDataset.html)
+* [KmlLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.KmlLayer.html)
 
 ## Offline data
 

@@ -19,8 +19,8 @@
     ],
     "relevant_apis": [
         "DistanceCompositeSceneSymbol",
-        "Range",
-        "RangeCollection"
+        "DistanceCompositeSceneSymbol.Ranges",
+        "DistanceSymbolRange"
     ],
     "snippets": [
         "UseDistanceCompositeSym.xaml.cs",

@@ -23,8 +23,8 @@
         "GeoView.IdentifyLayerAsync",
         "IdentifyLayerResult",
         "KmlLayer",
-        "KmlPlacemark",
-        "KmlPlacemark.BalloonContent"
+        "KmlNode.BalloonContent",
+        "KmlPlacemark"
     ],
     "snippets": [
         "IdentifyKmlFeatures.xaml.cs",

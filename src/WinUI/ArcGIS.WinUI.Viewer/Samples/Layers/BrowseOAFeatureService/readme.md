@@ -24,10 +24,10 @@ Select a layer to display from the list of layers shown in an OGC API service.
 
 ## Relevant API
 
-* OgcFeatureCollectionInfo
-* OgcFeatureCollectionTable
-* OgcFeatureService
-* OgcFeatureServiceInfo
+* [OgcFeatureCollectionInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.OgcFeatureCollectionInfo.html)
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.OgcFeatureCollectionTable.html)
+* [OgcFeatureService](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.OgcFeatureService.html)
+* [OgcFeatureServiceInfo](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Ogc.OgcFeatureServiceInfo.html)
 
 ## About the data
 

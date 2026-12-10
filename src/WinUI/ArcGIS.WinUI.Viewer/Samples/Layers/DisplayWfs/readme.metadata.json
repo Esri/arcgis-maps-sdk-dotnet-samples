@@ -23,7 +23,7 @@
     ],
     "relevant_apis": [
         "FeatureLayer",
-        "MapView.NavigationCompleted",
+        "GeoView.NavigationCompleted",
         "WfsFeatureTable",
         "WfsFeatureTable.PopulateFromServiceAsync"
     ],

@@ -20,8 +20,8 @@ When the sample opens, it will automatically display the map in the mobile map p
 
 ## Relevant API
 
-* MapView
-* MobileMapPackage
+* [MapView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.MapView.html)
+* [MobileMapPackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileMapPackage.html)
 
 ## About the data
 

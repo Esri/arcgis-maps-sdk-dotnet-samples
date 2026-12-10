@@ -21,10 +21,10 @@
     ],
     "relevant_apis": [
         "ApplyEditsAsync",
+        "Attachment.GetDataAsync",
+        "AttachmentsFormElement.FetchAttachmentsAsync",
         "DeleteAttachmentAsync",
         "FeatureLayer",
-        "FetchAttachmentsAsync",
-        "FetchDataAsync",
         "ServiceFeatureTable",
         "UpdateFeatureAsync"
     ],

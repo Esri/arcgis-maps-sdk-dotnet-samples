@@ -6,11 +6,11 @@ Use different feature request modes to populate the map from a service feature t
 
 ## Use case
 
-`ServiceFeatureTable` supports three request modes, which define how features are requested from the service and stored in the local table. The feature request modes have different performance characteristics. Use **On interaction cache** in scenarios with large amounts of infrequently edited data. Use **manual cache** in scenarios where you want to explicitly control requests for features. Use **no cache** in scenarios where you always want the freshest data. 
+`ServiceFeatureTable` supports three request modes, which define how features are requested from the service and stored in the local table. The feature request modes have different performance characteristics. Use **On interaction cache** in scenarios with large amounts of infrequently edited data. Use **manual cache** in scenarios where you want to explicitly control requests for features. Use **no cache** in scenarios where you always want the freshest data.
 
 ## How to use the sample
 
-Run the sample and use the radio buttons to change what feature request modes you want to use (the default value is  **on interaction cache**). After you selected which feature request mode to use, click the `Populate` button to apply the feature request mode. 
+Run the sample and use the radio buttons to change what feature request modes you want to use (the default value is  **on interaction cache**). After you selected which feature request mode to use, click the `Populate` button to apply the feature request mode.
 
 ## How it works
 
@@ -21,13 +21,13 @@ Run the sample and use the radio buttons to change what feature request modes yo
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureRequestMode.ManualCache
-* FeatureRequestMode.NoCache
-* FeatureRequestMode.OnInteractionCache
-* ServiceFeatureTable
-* ServiceFeatureTable.FeatureRequestMode
-* ServiceFeatureTable.PopulateFromServiceAsync
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FeatureRequestMode.ManualCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [FeatureRequestMode.NoCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [FeatureRequestMode.OnInteractionCache](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureRequestMode.html)
+* [ServiceFeatureTable.FeatureRequestMode](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.FeatureRequestMode.html)
+* [ServiceFeatureTable.PopulateFromServiceAsync](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.PopulateFromServiceAsync.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 
 ## About the data
 

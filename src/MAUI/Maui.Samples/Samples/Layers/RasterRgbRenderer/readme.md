@@ -22,11 +22,11 @@ Choose one of the stretch parameter types. The other options will adjust based o
 
 ## Relevant API
 
-* Basemap
-* Raster
-* RasterLayer
-* RGBRenderer
-* StretchParameters
+* [Basemap](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Basemap.html)
+* [BaseStretchRenderer.StretchParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.BaseStretchRenderer.StretchParameters.html)
+* [Raster](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.Raster.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
+* [RGBRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RgbRenderer.html)
 
 ## Offline data
 

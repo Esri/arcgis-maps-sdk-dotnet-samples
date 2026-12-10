@@ -17,10 +17,10 @@
         "/net/latest/winui/sample-code/identify-layers.htm"
     ],
     "relevant_apis": [
+        "GeoView.IdentifyLayersAsync",
+        "ILayerContent.Name",
         "IdentifyLayerResult",
-        "IdentifyLayerResult.LayerContent.Name",
-        "IdentifyLayerResult.SublayerResults",
-        "MapView.IdentifyLayersAsync"
+        "IdentifyLayerResult.SublayerResults"
     ],
     "snippets": [
         "IdentifyLayers.xaml.cs",

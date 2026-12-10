@@ -24,9 +24,9 @@ Pan and zoom to view the route displayed by the feature collection layer. Toggle
 
 ## Relevant API
 
-* AGSFeatureCollection
-* AGSFeatureCollectionLayer
-* AGSFeatureCollectionTable
+* [FeatureCollection](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureCollection.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureCollectionLayer.html)
+* [FeatureCollectionTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureCollectionTable.html)
 
 ## Tags
 

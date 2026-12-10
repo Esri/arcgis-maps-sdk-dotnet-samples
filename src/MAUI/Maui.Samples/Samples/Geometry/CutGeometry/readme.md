@@ -19,9 +19,9 @@ Tap the "Cut" button to cut the polygon with the polyline and see the resulting 
 
 ## Relevant API
 
-* GeometryEngine.Cut
-* Polygon
-* Polyline
+* [GeometryEngine.Cut](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Cut.html)
+* [Polygon](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Polygon.html)
+* [Polyline](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.Polyline.html)
 
 ## Tags
 

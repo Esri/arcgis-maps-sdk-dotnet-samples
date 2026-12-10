@@ -66,12 +66,15 @@ def parse_apis(apis_string: str) -> typing.List[str]:
     Parse the `Relevant API` section and get a list of APIs.
 
     :param apis_string: A string containing all APIs.
-    :return: A sorted list of stripped API names.
+    :return: A sorted list of stripped API names without Markdown links.
     """
     apis = list(filter(bool, apis_string.splitlines()))
     if not apis:
         raise Exception('README Relevant API parse failure!')
-    return sorted([api.lstrip('*- ').rstrip() for api in apis])
+    return sorted([
+        re.sub(r'^\[([^\]]+)\]\(.*\)$', r'\1', api.lstrip('*- ').rstrip())
+        for api in apis
+    ])
 
 
 def parse_tags(tags_string: str) -> typing.List[str]:

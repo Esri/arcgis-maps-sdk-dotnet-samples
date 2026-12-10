@@ -6,7 +6,7 @@ Get the cell value of a local raster at the tapped location and display the resu
 
 ## Use case
 
-You may want to identify a raster layer to get its exact cell value in the case the approximate value conveyed by its symbology is not sufficient. The information available for the raster cell depends on the type of raster layer being identified. For example, a 3-band satellite or aerial image might provide 8-bit RGB values, whereas a digital elevation model (DEM) would provide floating point z values. By identifying a raster cell of a DEM, you can retrieve the precise elevation of a location. 
+You may want to identify a raster layer to get its exact cell value in the case the approximate value conveyed by its symbology is not sufficient. The information available for the raster cell depends on the type of raster layer being identified. For example, a 3-band satellite or aerial image might provide 8-bit RGB values, whereas a digital elevation model (DEM) would provide floating point z values. By identifying a raster cell of a DEM, you can retrieve the precise elevation of a location.
 
 ## How to use the sample
 
@@ -18,15 +18,15 @@ Tap or move your cursor over an area of the raster to identify a raster cell and
 2. On tap:
   * Call `IdentifyLayerAsync` passing in the screen point, tolerance, and maximum number of results per layer.
   * Await the result of the identify and then get the `GeoElement` from the layer result.
-  * Create a callout at the calculated map point and populate the callout content with text from the `RasterCell` attributes. 
+  * Create a callout at the calculated map point and populate the callout content with text from the `RasterCell` attributes.
 
 ## Relevant API
 
-* GeoView.IdentifyLayerAsync
-* IdentifyLayerResult
-* RasterCell
-* RasterCell.Attributes
-* RasterLayer
+* [GeoElement.Attributes](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.Attributes.html)
+* [GeoView.IdentifyLayerAsync](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.GeoView.IdentifyLayerAsync.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [RasterCell](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Rasters.RasterCell.html)
+* [RasterLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.RasterLayer.html)
 
 ## Offline data
 

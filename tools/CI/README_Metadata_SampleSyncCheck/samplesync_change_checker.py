@@ -1,5 +1,7 @@
 import subprocess
 import os
+import sys
+
 
 def main():
 
@@ -11,10 +13,10 @@ def main():
     metadata_script_path = os.path.join(".", "tools", "metadata_tools", "process_metadata.py")
 
     print("Copying readmes")
-    subprocess.run(["python", readme_script_path])
+    subprocess.run([sys.executable, readme_script_path], check=True)
 
     print("Updating metadata")
-    subprocess.run(["python", metadata_script_path])
+    subprocess.run([sys.executable, metadata_script_path], check=True)
 
     return
 

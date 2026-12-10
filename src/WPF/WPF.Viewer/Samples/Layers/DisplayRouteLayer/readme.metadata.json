@@ -16,9 +16,9 @@
         "/net/latest/wpf/sample-code/display-route-layer.htm"
     ],
     "relevant_apis": [
-        "AGSFeatureCollection",
-        "AGSFeatureCollectionLayer",
-        "AGSFeatureCollectionTable"
+        "FeatureCollection",
+        "FeatureCollectionLayer",
+        "FeatureCollectionTable"
     ],
     "snippets": [
         "DisplayRouteLayer.xaml.cs",

@@ -21,8 +21,8 @@ Run the sample and a map will appear. As you navigate the map, map tiles will be
 
 ## Relevant API
 
-* Basemap
-* WebTiledLayer
+* [Basemap](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Basemap.html)
+* [WebTiledLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.WebTiledLayer.html)
 
 ## About the data
 

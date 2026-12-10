@@ -23,11 +23,11 @@ The sample loads with the sublayer visible on the map. Change the sublayer's vis
 
 ## Relevant API
 
-* LabelDefinition
-* ServiceFeatureTable
-* SimpleLabelExpression
-* SubtypeFeatureLayer
-* SubtypeSublayer
+* [LabelDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.LabelDefinition.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [SimpleLabelExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Labeling.SimpleLabelExpression.html)
+* [SubtypeFeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.SubtypeFeatureLayer.html)
+* [SubtypeSublayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.SubtypeSublayer.html)
 
 ## About the data
 

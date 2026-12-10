@@ -24,11 +24,11 @@ The sample displays a map with a set of symbols that represent the categories of
 
 ## Relevant API
 
-* FeatureLayer
-* Symbol
-* SymbolStyle
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [Symbol](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.Symbol.html)
+* [SymbolStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SymbolStyle.html)
+* [UniqueValue](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.UniqueValue.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.UniqueValueRenderer.html)
 
 ## About the data
 

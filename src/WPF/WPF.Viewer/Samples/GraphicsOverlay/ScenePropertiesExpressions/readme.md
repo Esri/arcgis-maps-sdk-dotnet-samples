@@ -23,13 +23,13 @@ Adjust the heading and pitch sliders to rotate the cone.
 
 ## Relevant API
 
-* Graphic.Attributes
-* GraphicsOverlay
-* SceneProperties
-* SceneProperties.HeadingExpression
-* SceneProperties.PitchExpression
-* SimpleRenderer
-* SimpleRenderer.SceneProperties
+* [GeoElement.Attributes](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeoElement.Attributes.html)
+* [GraphicsOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GraphicsOverlay.html)
+* [Renderer.SceneProperties](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.Renderer.SceneProperties.html)
+* [RendererSceneProperties.HeadingExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.RendererSceneProperties.HeadingExpression.html)
+* [RendererSceneProperties.PitchExpression](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.RendererSceneProperties.PitchExpression.html)
+* [RendererSceneProperties](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.RendererSceneProperties.html)
+* [SimpleRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.SimpleRenderer.html)
 
 ## Tags
 

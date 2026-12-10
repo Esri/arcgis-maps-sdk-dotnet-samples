@@ -21,10 +21,10 @@ Use the radio buttons to toggle between the dictionary symbols from the web styl
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* DictionarySymbolStyleConfiguration
-* PortalItem
+* [DictionaryRenderer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionaryRenderer.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionarySymbolStyle.html)
+* [DictionarySymbolStyleConfiguration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Symbology.DictionarySymbolStyleConfiguration.html)
+* [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## Offline data
 

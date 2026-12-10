@@ -21,9 +21,9 @@ Tap the map to see the nearest address displayed in a callout.
 
 ## Relevant API
 
-* GeocodeParameters
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.GeocodeParameters.html)
+* [LocatorTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.LocatorTask.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Geocoding.ReverseGeocodeParameters.html)
 
 ## Additional information
 

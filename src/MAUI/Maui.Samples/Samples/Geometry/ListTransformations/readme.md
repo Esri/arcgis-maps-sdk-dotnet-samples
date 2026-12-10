@@ -23,12 +23,12 @@ If the selected transformation is not usable (has missing grid files) then an er
 
 ## Relevant API
 
-* DatumTransformation
-* GeographicTransformation
-* GeographicTransformationStep
-* GeometryEngine
-* GeometryEngine.Project
-* TransformationCatalog
+* [DatumTransformation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.DatumTransformation.html)
+* [GeographicTransformation](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeographicTransformation.html)
+* [GeographicTransformationStep](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeographicTransformationStep.html)
+* [GeometryEngine.Project](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.Project.html)
+* [GeometryEngine](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.GeometryEngine.html)
+* [TransformationCatalog](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Geometry.TransformationCatalog.html)
 
 ## About the data
 

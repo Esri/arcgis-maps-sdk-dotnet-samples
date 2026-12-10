@@ -18,8 +18,8 @@
     ],
     "relevant_apis": [
         "DrawStatus",
-        "DrawStatusChangedEvent",
-        "DrawStatusChangedListener",
+        "DrawStatusChanged",
+        "GeoView.DrawStatusChanged",
         "Map",
         "MapView"
     ],

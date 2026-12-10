@@ -14,17 +14,17 @@ The application loads with the "Orbit camera around plane" option (i.e. camera w
 
 ## How it works
 
-1.  Create an instance of a class extending `CameraController`: `GlobeCameraController`, `OrbitLocationCameraController`, `OrbitGeoElementCameraController`.
-2.  Set the scene view's camera controller with `SceneView.CameraController = cameraController`.
+1. Create an instance of a class extending `CameraController`: `GlobeCameraController`, `OrbitLocationCameraController`, `OrbitGeoElementCameraController`.
+2. Set the scene view's camera controller with `SceneView.CameraController = cameraController`.
 
 ## Relevant API
 
-*   Camera
-*   GlobeCameraController
-*   OrbitGeoElementCameraController
-*   OrbitLocationCameraController
-*   Scene
-*   SceneView
+* [Camera](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Camera.html)
+* [GlobeCameraController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GlobeCameraController.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.OrbitGeoElementCameraController.html)
+* [OrbitLocationCameraController](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.OrbitLocationCameraController.html)
+* [Scene](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Scene.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.SceneView.html)
 
 ## Tags
 

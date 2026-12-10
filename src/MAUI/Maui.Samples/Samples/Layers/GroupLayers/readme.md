@@ -25,8 +25,8 @@ The layers in the map will be displayed in a table of contents. Toggle the check
 
 ## Relevant API
 
-* GroupLayer
-* ILayerContent
+* [GroupLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.GroupLayer.html)
+* [ILayerContent](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ILayerContent.html)
 
 ## Additional information
 

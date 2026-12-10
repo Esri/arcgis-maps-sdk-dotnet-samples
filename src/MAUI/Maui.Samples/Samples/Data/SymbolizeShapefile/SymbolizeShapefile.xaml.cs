@@ -21,7 +21,7 @@ namespace ArcGIS.Samples.SymbolizeShapefile
         name: "Symbolize shapefile",
         category: "Data",
         description: "Display a shapefile with custom symbology.",
-        instructions: "Tap the button to apply a new symbology renderer to the feature layer created from the shapefile. ",
+        instructions: "Tap the button to apply a new symbology renderer to the feature layer created from the shapefile.",
         tags: new[] { "package", "shape file", "shapefile", "symbology", "visualization" })]
     [ArcGIS.Samples.Shared.Attributes.OfflineData("d98b3e5293834c5f852f13c569930caa")]
     public partial class SymbolizeShapefile : ContentPage

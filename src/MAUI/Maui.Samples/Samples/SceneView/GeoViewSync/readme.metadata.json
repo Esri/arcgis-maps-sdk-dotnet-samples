@@ -26,12 +26,12 @@
     ],
     "relevant_apis": [
         "GeoView",
+        "GeoView.GetCurrentViewpoint",
         "GeoView.NavigationCompleted",
+        "GeoView.SetViewpoint",
         "GeoView.ViewpointChanged",
-        "GetCurrentViewPoint",
         "MapView",
-        "SceneView",
-        "SetViewPoint"
+        "SceneView"
     ],
     "snippets": [
         "GeoViewSync.xaml.cs",

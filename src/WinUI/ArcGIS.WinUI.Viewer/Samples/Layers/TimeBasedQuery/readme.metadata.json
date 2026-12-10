@@ -17,7 +17,7 @@
     ],
     "relevant_apis": [
         "QueryParameters",
-        "ServiceFeatureTable.PopulateFromService",
+        "ServiceFeatureTable.PopulateFromServiceAsync",
         "TimeExtent"
     ],
     "snippets": [

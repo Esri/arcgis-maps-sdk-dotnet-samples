@@ -19,9 +19,9 @@
     ],
     "relevant_apis": [
         "ArcGISMapImageLayer",
+        "GeoModel.OperationalLayers",
         "Map",
-        "MapView",
-        "MapView.OperationalLayers"
+        "MapView"
     ],
     "snippets": [
         "ManageOperationalLayers.xaml.cs",

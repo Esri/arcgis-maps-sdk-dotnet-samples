@@ -26,13 +26,13 @@ Tap on the map to add a feature symbolizing the user's location. Tap "View table
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureLayer
-* FeatureTable
-* FieldDescription
-* Geodatabase
-* GeodatabaseFeatureTable
-* TableDescription
+* [ArcGISFeature](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ArcGISFeature.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [FeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureTable.html)
+* [FieldDescription](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FieldDescription.html)
+* [Geodatabase](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Geodatabase.html)
+* [GeodatabaseFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.GeodatabaseFeatureTable.html)
+* [TableDescription](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.TableDescription.html)
 
 ## Additional information
 

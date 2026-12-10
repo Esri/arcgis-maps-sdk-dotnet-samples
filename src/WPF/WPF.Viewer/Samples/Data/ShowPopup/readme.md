@@ -22,9 +22,9 @@ Tap on the features to prompt a popup that displays information about the featur
 
 ## Relevant API
 
-* IdentifyLayerResult
-* Map
-* PopupViewer
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [PopupViewer](https://github.com/Esri/arcgis-maps-sdk-dotnet-toolkit/blob/main/docs/popup-viewer.md)
 
 ## About the data
 

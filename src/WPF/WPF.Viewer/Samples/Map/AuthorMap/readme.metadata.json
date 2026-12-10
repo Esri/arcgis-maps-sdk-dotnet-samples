@@ -20,11 +20,11 @@
     ],
     "relevant_apis": [
         "AuthenticationManager",
-        "ChallengeHandler",
-        "GenerateCredentialAsync",
-        "IOAuthAuthorizeHandler",
+        "AuthenticationManager.OAuthHandler",
+        "IOAuthHandler",
         "Map",
         "Map.SaveAsAsync",
+        "OAuthUserCredential.CreateAsync",
         "Portal"
     ],
     "snippets": [

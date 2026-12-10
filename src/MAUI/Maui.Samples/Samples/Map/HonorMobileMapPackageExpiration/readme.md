@@ -24,8 +24,8 @@ Load the sample. The author of the MMPK used in this sample chose to set the MMP
 
 ## Relevant API
 
-* Expiration
-* MobileMapPackage
+* [Expiration](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Expiration.html)
+* [MobileMapPackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileMapPackage.html)
 
 ## Offline data
 

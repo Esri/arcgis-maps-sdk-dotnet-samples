@@ -23,10 +23,10 @@ The feature collection is loaded from the Portal item when the sample starts.
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* Portal
-* PortalItem
+* [FeatureCollection](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.FeatureCollection.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureCollectionLayer.html)
+* [Portal](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.ArcGISPortal.html)
+* [PortalItem](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Portal.PortalItem.html)
 
 ## About the data
 

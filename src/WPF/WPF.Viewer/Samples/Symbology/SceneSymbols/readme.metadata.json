@@ -29,7 +29,7 @@
         "/net/latest/wpf/sample-code/scene-symbols.htm"
     ],
     "relevant_apis": [
-        "SceneSymbol.AnchorPosition",
+        "MarkerSceneSymbol.AnchorPosition",
         "SimpleMarkerSceneSymbol",
         "SimpleMarkerSceneSymbol.Style"
     ],

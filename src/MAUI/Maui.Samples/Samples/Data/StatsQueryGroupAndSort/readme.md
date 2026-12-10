@@ -29,15 +29,15 @@ The sample will start with some default options selected. You can immediately ta
 
 ## Relevant API
 
-* Field
-* OrderBy
-* QueryParameters
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
-* StatisticType
+* [Field](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.Field.html)
+* [OrderBy](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.OrderBy.html)
+* [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
+* [StatisticDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.StatisticDefinition.html)
+* [StatisticRecord](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.StatisticRecord.html)
+* [StatisticsQueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.StatisticsQueryParameters.html)
+* [StatisticsQueryResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.StatisticsQueryResult.html)
+* [StatisticType](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.StatisticType.html)
 
 ## About the data
 

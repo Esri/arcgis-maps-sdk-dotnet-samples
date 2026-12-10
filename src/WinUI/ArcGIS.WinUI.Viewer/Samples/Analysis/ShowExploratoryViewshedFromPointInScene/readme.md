@@ -21,11 +21,11 @@ Use the sliders to change the properties (heading, pitch, etc.) of the explorato
 
 ## Relevant API
 
-* AnalysisOverlay
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* ExploratoryLocationViewshed
-* ExploratoryViewshed
+* [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
+* [ArcGISSceneLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISSceneLayer.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ArcGISTiledElevationSource.html)
+* [ExploratoryLocationViewshed](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryLocationViewshed.html)
+* [ExploratoryViewshed](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryViewshed.html)
 
 ## About the data
 

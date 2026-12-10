@@ -31,11 +31,11 @@ Configure the map view:
 
 ## Relevant API
 
-* DynamicEntity
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* LabelDefinition
-* TrackDisplayProperties
+* [DynamicEntity](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntity.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.RealTime.DynamicEntityDataSource.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.DynamicEntityLayer.html)
+* [LabelDefinition](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.LabelDefinition.html)
+* [TrackDisplayProperties](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.TrackDisplayProperties.html)
 
 ## About the data
 

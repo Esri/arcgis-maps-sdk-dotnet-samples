@@ -31,12 +31,12 @@ To start a `LocalServer` and attach a `LocalService`:
 
 ## Relevant API
 
-* LocalFeatureService
-* LocalGeoprocessingService
-* LocalMapService
-* LocalServer
-* LocalServerStatus
-* LocalService
+* [LocalFeatureService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalFeatureService.html)
+* [LocalGeoprocessingService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalGeoprocessingService.html)
+* [LocalMapService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalMapService.html)
+* [LocalServer](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServer.html)
+* [LocalServerStatus](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalServerStatus.html)
+* [LocalService](https://developers.arcgis.com/net/v200/api-reference/api/netfx/LocalServices/Esri.ArcGISRuntime.LocalServices.LocalService.html)
 
 ## Offline data
 

@@ -312,8 +312,9 @@ class sample_metadata:
             lines = body_parts[0].split("\n")
             cleaned_lines = []
             for line in lines:
-                # removes nonsense formatting
-                cleaned_line = line.strip("*").strip("-").split("-")[0].strip("`").strip().strip("`").replace("::", ".")
+                # parse markdown link to get only the name and remove nonsense formatting
+                cleaned_line = re.sub(r'^\[([^\]]+)\]\(.*\)$', r'\1', line.lstrip('*- ').rstrip())
+                cleaned_line = cleaned_line.split("-")[0].strip("`").strip().strip("`").replace("::", ".")
                 cleaned_lines.append(cleaned_line)
             self.relevant_api = list(dict.fromkeys(cleaned_lines))
             self.relevant_api.sort()

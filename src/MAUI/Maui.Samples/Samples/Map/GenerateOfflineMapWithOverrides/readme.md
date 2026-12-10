@@ -45,15 +45,15 @@ After you have set up the overrides to your liking, tap the "Generate offline ma
 
 ## Relevant API
 
-* ExportTileCacheParameters
-* GenerateGeodatabaseParameters
-* GenerateLayerOption
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameterOverrides
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapParametersKey
-* OfflineMapTask
+* [ExportTileCacheParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.ExportTileCacheParameters.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateGeodatabaseParameters.html)
+* [GenerateLayerOption](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateLayerOption.html)
+* [GenerateOfflineMapJob](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapJob.html)
+* [GenerateOfflineMapParameterOverrides](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameterOverrides.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapParameters.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.GenerateOfflineMapResult.html)
+* [OfflineMapParametersKey](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapParametersKey.html)
+* [OfflineMapTask](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Tasks.Offline.OfflineMapTask.html)
 
 ## Additional information
 

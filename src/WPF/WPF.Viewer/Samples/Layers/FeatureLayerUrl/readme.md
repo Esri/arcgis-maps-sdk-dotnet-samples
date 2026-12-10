@@ -15,16 +15,16 @@ Run the sample and view the feature service as an operational layer on top of th
 ## How it works
 
 1. Create a `ServiceFeatureTable` from a URL.
-1. Create a feature layer from the service feature table.
-2. Add the feature layer to your ArcGISMap using `Map.OperationalLayers.Add(FeatureLayer)`.
+2. Create a feature layer from the service feature table.
+3. Add the feature layer to your ArcGISMap using `Map.OperationalLayers.Add(FeatureLayer)`.
 
 ## Relevant API
 
-* Basemap
-* FeatureLayer
-* Map
-* MapView
-* ServiceFeatureTable
+* [Basemap](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Basemap.html)
+* [FeatureLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.FeatureLayer.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.ServiceFeatureTable.html)
 
 ## Tags
 

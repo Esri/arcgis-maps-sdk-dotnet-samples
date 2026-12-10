@@ -23,13 +23,13 @@
         "/net/latest/winui/sample-code/play-kml-tour.htm"
     ],
     "relevant_apis": [
+        "KmlNode.PropertyChanged",
         "KmlTour",
-        "KmlTour.PropertyChanged",
         "KmlTour.TourStatus",
         "KmlTourController",
-        "KmlTourController.Pause()",
-        "KmlTourController.Play()",
-        "KmlTourController.Reset()",
+        "KmlTourController.Pause",
+        "KmlTourController.Play",
+        "KmlTourController.Reset",
         "KmlTourController.Tour"
     ],
     "snippets": [

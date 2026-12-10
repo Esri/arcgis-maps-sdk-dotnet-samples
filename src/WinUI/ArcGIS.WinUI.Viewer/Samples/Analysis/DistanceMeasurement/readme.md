@@ -21,9 +21,9 @@ Choose a unit system for the measurement. Click any location in the scene to sta
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryLocationDistanceMeasurement
-* ExploratoryLocationDistanceMeasurement.MeasurementChanged
+* [AnalysisOverlay](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.AnalysisOverlay.html)
+* [ExploratoryLocationDistanceMeasurement.MeasurementChanged](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryLocationDistanceMeasurement.MeasurementChanged.html)
+* [ExploratoryLocationDistanceMeasurement](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.UI.GeoAnalysis.ExploratoryLocationDistanceMeasurement.html)
 
 ## Additional information
 

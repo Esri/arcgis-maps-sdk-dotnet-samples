@@ -23,8 +23,8 @@ When the sample opens, it will automatically display the Scene in the Mobile Map
 
 ## Relevant API
 
-* MobileScenePackage
-* SceneView
+* [MobileScenePackage](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.MobileScenePackage.html)
+* [SceneView](https://developers.arcgis.com/net/api-reference/api/net/Maui/Esri.ArcGISRuntime.Maui.SceneView.html)
 
 ## Offline data
 

@@ -22,7 +22,7 @@
     "relevant_apis": [
         "FeatureTable.QueryExtentAsync",
         "FeatureTable.QueryFeatureCountAsync",
-        "MapView.GetCurrentViewpoint(ViewpointType)",
+        "GeoView.GetCurrentViewpoint",
         "QueryParameters",
         "QueryParameters.Geometry",
         "QueryParameters.SpatialRelationship",

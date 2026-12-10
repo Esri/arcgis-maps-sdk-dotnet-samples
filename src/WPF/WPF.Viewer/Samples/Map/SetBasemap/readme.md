@@ -21,10 +21,10 @@ Use the drop down menu to select the active basemap from the list of available b
 
 ## Relevant API
 
-* BasemapGallery
-* BasemapStyle
-* Map
-* MapView
+* [BasemapGallery](https://github.com/Esri/arcgis-maps-sdk-dotnet-toolkit/blob/main/docs/basemap-gallery.md)
+* [BasemapStyle](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.BasemapStyle.html)
+* [Map](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.Map.html)
+* [MapView](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.MapView.html)
 
 ## Additional information
 

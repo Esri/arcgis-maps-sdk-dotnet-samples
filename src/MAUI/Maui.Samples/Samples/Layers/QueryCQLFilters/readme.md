@@ -25,9 +25,9 @@ Enter a CQL query. Press the "Apply query" button to see the query applied to th
 
 ## Relevant API
 
-* OgcFeatureCollectionTable
-* QueryParameters
-* TimeExtent
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.OgcFeatureCollectionTable.html)
+* [QueryParameters](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.QueryParameters.html)
+* [TimeExtent](https://developers.arcgis.com/net/api-reference/api/netwin/winui/Esri.ArcGISRuntime.UI.Controls.GeoView.TimeExtent.html)
 
 ## About the data
 

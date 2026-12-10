@@ -25,7 +25,7 @@
         "GeoView.DrawStatusChanged",
         "GeoView.ExportImageAsync",
         "RuntimeImage",
-        "RuntimeImage.ToImageSourceAsync"
+        "RuntimeImageExtensions.ToImageSourceAsync"
     ],
     "snippets": [
         "TakeScreenshot.xaml.cs",

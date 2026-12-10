@@ -19,7 +19,7 @@
     ],
     "relevant_apis": [
         "DictionaryRenderer",
-        "SymbolDictionary"
+        "DictionarySymbolStyle"
     ],
     "snippets": [
         "FeatureLayerDictionaryRenderer.xaml.cs",

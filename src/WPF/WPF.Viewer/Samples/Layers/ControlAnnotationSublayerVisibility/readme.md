@@ -25,9 +25,9 @@ Use the checkboxes to manually set "Open" and "Closed" annotation sublayers visi
 
 ## Relevant API
 
-* AnnotationLayer
-* AnnotationSublayer
-* LayerContent
+* [AnnotationLayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.AnnotationLayer.html)
+* [AnnotationSublayer](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.AnnotationSublayer.html)
+* [LayerContent](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ILayerContent.html)
 
 ## Offline data
 
@@ -36,6 +36,7 @@ This sample uses [Gas Device Anno Mobile Map Package](https://arcgisruntime.maps
 ## About the data
 
 The scale ranges were set by the map's author using ArcGIS Pro:
+
 * The "Open" annotation sublayer has its maximum scale set to 1:500 and its minimum scale set to 1:2000.
 * The "Closed" annotation sublayer has no minimum or maximum scales set, so will be drawn at all scales.
 

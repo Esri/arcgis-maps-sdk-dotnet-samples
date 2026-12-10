@@ -20,10 +20,10 @@ Tap to identify features. An alert will show all layers with features under the 
 
 ## Relevant API
 
-* IdentifyLayerResult
-* IdentifyLayerResult.LayerContent.Name
-* IdentifyLayerResult.SublayerResults
-* MapView.IdentifyLayersAsync
+* [GeoView.IdentifyLayersAsync](https://developers.arcgis.com/net/api-reference/api/netwin/wpf/Esri.ArcGISRuntime.UI.Controls.GeoView.IdentifyLayersAsync.html)
+* [IdentifyLayerResult.SublayerResults](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.SublayerResults.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Data.IdentifyLayerResult.html)
+* [ILayerContent.Name](https://developers.arcgis.com/net/api-reference/api/netwin/Esri.ArcGISRuntime/Esri.ArcGISRuntime.Mapping.ILayerContent.Name.html)
 
 ## Additional information
 

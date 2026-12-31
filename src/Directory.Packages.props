@@ -16,7 +16,7 @@
     <PackageVersion Include="Esri.Calcite.WPF" Version="1.1.0" />
     <PackageVersion Include="Esri.Calcite.Maui" Version="1.1.0" />
     <PackageVersion Include="Esri.Calcite.WinUI" Version="1.1.0" />
-    <PackageVersion Include="Markdig" Version="0.45.0" />
+    <PackageVersion Include="Markdig" Version="1.8.0" />
     <PackageVersion Include="Microsoft.Web.WebView2" Version="1.0.3800.47" />
     <PackageVersion Include="System.Text.Json" Version="9.0.13" />
     <PackageVersion Include="System.Speech" Version="9.0.13" />
